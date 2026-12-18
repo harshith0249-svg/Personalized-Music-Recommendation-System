@@ -1,0 +1,706 @@
+track_name,artists,language,mood,track_genre,danceability,energy,acousticness,instrumentalness,valence,tempo,loudness,speechiness
+Hellallallo,A.R. Rahman;Rakshita Suresh;Anantha Sreeram,Telugu,Energetic,Dance,0.779,0.695,0.0293,1.11e-06,0.507,124.963,-6.045,0.046
+Rara Dheevara,Santhosh Venky;Ravi Basrur;Ramajogayya Sastry,Telugu,Energetic,Dance,0.622,0.958,0.0218,0.000557,0.347,129.986,-4.997,0.0858
+Yetta Yetta,Thaman S;Sri Krishna;Bhaskarabhatla,Telugu,Energetic,Dance,0.571,0.886,0.587,1.57e-06,0.928,172.272,-3.25,0.227
+Kamsahamnida,Sid Sriram;Thaman S;Kasarla Shyam,Telugu,Happy,Pop,0.862,0.674,0.497,0.000412,0.728,115.008,-4.483,0.197
+Chamiki,G. V. Prakash;Ken Karunaas;Bhaskarabhatla,Telugu,Energetic,Dance,0.86,0.528,0.699,0.0,0.861,129.977,-8.627,0.19
+Sancharame,Hesham Abdul Wahab;Gorati Venkanna,Telugu,Happy,Pop,0.596,0.761,0.196,4.11e-05,0.72,90.124,-7.444,0.0529
+Rai Rai Raa Raa,A.R. Rahman;Anantha Sreeram,Telugu,Energetic,Dance,0.826,0.918,0.0379,2.99e-05,0.822,128.016,-4.875,0.0537
+Endhayya Saami,Shweta Mohan;Ajay Gogavale;Ramajogayya Sastry;Ajay-Atul,Telugu,Energetic,Dance,0.737,0.325,0.854,0.000401,0.933,134.926,-10.678,0.0399
+Rubaroo,Bheems Ceciroleo;Chinmayi;Bhaskarabhatla,Telugu,Romantic,Soul,0.588,0.472,0.562,2.92e-06,0.361,119.96,-8.711,0.0321
+Aaya Sher,Anirudh Ravichander;Jangi Reddy;Arjun Chandy;Kasarla Shyam,Telugu,Energetic,Dance,0.707,0.956,0.126,0.000686,0.33,133.022,-4.537,0.154
+Aura of Ustaad,Devi Sri Prasad;S.P. Abhishek;The Indian Choral Ensemble;Chandra Bose,Telugu,Energetic,Dance,0.759,0.931,0.255,0.00926,0.567,108.026,-8.12,0.13
+Thippukuntannav,Vijai Bulganin;Ramu Rathod;Aditi Bhavaraju;Chandra Bose,Telugu,Happy,Pop,0.893,0.835,0.393,0.00371,0.839,129.972,-6.532,0.0706
+Nache Nache,Thaman S;Nakash Aziz;Brinda;Farooq Qaiser;Raqueeb Alam;Usha Uthup,Telugu,Happy,Pop,0.761,0.815,0.218,0.776,0.588,122.007,-4.662,0.0701
+Vaammo Vaayyo,Bheems Ceciroleo;Swathi Reddy UK;Dev Pawar,Telugu,Happy,Pop,0.788,0.947,0.617,0.00604,0.78,90.022,-6.504,0.0929
+Mega Victory Mass Song,Bheems Ceciroleo;Nakash Aziz;Vishal Dadlani;Kasarla Shyam,Telugu,Energetic,Dance,0.699,0.87,0.349,4.55e-06,0.702,145.983,-5.312,0.0809
+Dacoit Kannepettaro Mix,Raj-Koti;Gyaani;S. P. Balasubrahmanyam;Bhuvana Chandra,Telugu,Energetic,Dance,0.57,0.8,0.091,0.711,0.0404,99.942,-6.824,0.0401
+Sahana Sahana,Thaman S;Vishal Mishra;Sruthi Ranjani;Krishna Kanth,Telugu,Romantic,Soul,0.807,0.828,0.424,4.15e-05,0.762,98.999,-3.404,0.108
+Dekhlenge Saala,Devi Sri Prasad;Vishal Dadlani;Haripriya;Bhaskarabhatla,Telugu,Energetic,Dance,0.877,0.742,0.277,0.00623,0.86,98.004,-6.854,0.208
+Addham Mundhu,Bheems Ceciroleo;Chandra Bose;Kapil Kapilan;Shreya Ghoshal,Telugu,Energetic,Dance,0.725,0.761,0.832,0.0,0.881,142.492,-5.39,0.0978
+Sallangundaale,Mickey J. Meyer;Ritesh G Rao;Manisha Eerabathini;Chandra Bose,Telugu,Energetic,Dance,0.778,0.651,0.701,1.06e-05,0.844,109.99,-9.572,0.104
+Sasirekha,Bheems Ceciroleo;Madhupriya;Anantha Sreeram,Telugu,Happy,Pop,0.767,0.675,0.396,1.43e-06,0.436,132.044,-7.383,0.105
+Bella Bella,Bheems Ceciroleo;Nakash Aziz;Rohini Soratt;Suresh Gangula;Ravi Teja,Telugu,Happy,Pop,0.926,0.881,0.153,0.0,0.819,120.073,-5.707,0.131
+Bhimavaram Balma,Mickey J. Meyer;Naveen Polishetty;Nutana Mohan;Chandra Bose,Telugu,Happy,Pop,0.721,0.897,0.188,0.0,0.815,82.504,-7.781,0.0602
+Gira Gira Gingiraagirey,Mickey J. Meyer;Ram Miriyala;Kasarla Shyam,Telugu,Energetic,Dance,0.707,0.743,0.76,5.75e-05,0.743,88.995,-9.439,0.0705
+Rebel Saab,Thaman S;Sanjith Hegde;Blaaze;Ramajogayya Sastry,Telugu,Energetic,Dance,0.813,0.881,0.541,0.000628,0.866,112.355,-3.207,0.175
+GlobeTrotter,M. M. Keeravaani;Shruti Haasan;Kala Bhairava;Chaitanya Prasad,Telugu,Energetic,Dance,0.546,0.851,0.0513,0.00115,0.201,119.904,-4.271,0.149
+Chikiri Chikiri,A.R. Rahman;Mohit Chauhan;Balaji,Telugu,Happy,Pop,0.809,0.754,0.14,1.98e-06,0.745,114.945,-7.036,0.103
+Singaaraala Seethaakoka,G. V. Prakash;L. V. Revanth;Dhee;Bhaskarabhatla,Telugu,Energetic,Dance,0.675,0.669,0.664,0.0,0.856,93.821,-5.97,0.205
+Rambai Neemeeda Naku,Suresh Bobbili;Anurag Kulkarni;Jayasri Pallem;Mittapalli Surendar,Telugu,Happy,Pop,0.548,0.67,0.607,0.0,0.66,103.025,-6.413,0.217
+Chinni Gundelo,Vivek - Mervin;Mervin Solomon;Satya Yamini;Krishna Kanth,Telugu,Romantic,Soul,0.577,0.648,0.532,0.000262,0.711,170.015,-7.42,0.0676
+Nee Gunde Lona,Sai Abhyankkar;Jonita Gandhi;Ramajogayya Sastry,Telugu,Calm,Acoustic,0.338,0.364,0.64,3.06e-05,0.352,173.697,-12.241,0.0503
+Singari,Sai Abhyankkar;Ramajogayya Sastry,Telugu,Happy,Pop,0.809,0.733,0.161,0.0,0.815,119.964,-6.307,0.107
+Meesaala Pilla,Bheems Ceciroleo;Udit Narayan;Shweta Mohan;Bhaskarabhatla,Telugu,Happy,Pop,0.907,0.626,0.639,1.28e-05,0.799,134.769,-6.999,0.0924
+Guns and Roses,Thaman S;Harsha Darivemula,Telugu,Energetic,Dance,0.679,0.964,0.194,0.00495,0.492,93.021,-2.088,0.124
+Boom Boom,Sai Abhyankkar;Bhumi;Deepthi Suresh;Sanapati Bharadwaj Patrudu,Telugu,Happy,Pop,0.68,0.659,0.328,0.0,0.601,129.984,-8.234,0.0875
+Ningi Thaara,Anirudh Ravichander;Ravi G;Vivek,Telugu,Energetic,Dance,0.62,0.699,0.586,0.000108,0.591,79.368,-6.65,0.0494
+Suvvi Suvvi,Thaman S;Sruthi Ranjani;Kalyan Chakravarthy Tripuraneni,Telugu,Happy,Pop,0.612,0.501,0.875,0.0115,0.494,117.003,-7.087,0.0286
+Powerhouse,Anirudh Ravichander;Arivu;Rambabu Gosala,Telugu,Energetic,Dance,0.727,0.959,0.0357,1.11e-06,0.858,168.99,-4.442,0.12
+Onam,Chaitan Bharadwaj;Sahithi Chaganti;Surendra Krishna,Telugu,Happy,Pop,0.773,0.823,0.0104,0.00224,0.364,137.983,-7.236,0.0682
+Firestorm,Thaman S;Silambarasan TR;Raja Kumari;Deepak Blue,Telugu,Energetic,Dance,0.641,0.969,0.462,0.000168,0.506,97.046,-2.794,0.0746
+Mallika Gandha,Thaman S;Sid Sriram;Krishna Kanth,Telugu,Romantic,Soul,0.751,0.826,0.679,3.42e-05,0.673,114.906,-3.381,0.0364
+Vibe Undi,GowraHari;Armaan Malik;Krishna Kanth,Telugu,Happy,Pop,0.866,0.9,0.0234,9.61e-05,0.438,107.923,-5.054,0.127
+Nuvvunte Chaley,Vivek - Mervin;Anirudh Ravichander;Ram Pothineni,Telugu,Happy,Pop,0.336,0.633,0.488,0.0,0.263,90.03,-7.505,0.0514
+Anna Antene,Anirudh Ravichander;Krishna Kanth,Telugu,Energetic,Dance,0.455,0.455,0.504,0.0,0.256,149.906,-4.626,0.0284
+Monica,Anirudh Ravichander;Sublahshini;Krishna Kanth,Telugu,Happy,Pop,0.811,0.798,0.0644,6.84e-05,0.586,140.257,-4.037,0.214
+Viral Vayyari,Devi Sri Prasad;Haripriya;Kalyan Chakravarthy,Telugu,Happy,Pop,0.876,0.655,0.117,0.00218,0.433,82.524,-7.119,0.197
+Naa Koduka,Devi Sri Prasad;Sinduri Vishal,Telugu,Energetic,Dance,0.879,0.318,0.478,0.0,0.626,94.954,-11.679,0.0598
+Andhamaa Andhamaa,Hesham Abdul Wahab;Aavani Malhar;Vanamali,Telugu,Romantic,Soul,0.482,0.705,0.668,0.000766,0.327,171.76,-7.233,0.0685
+Hridayam Lopala,Anirudh Ravichander;Anumita Nadesan;Krishna Kanth,Telugu,Romantic,Soul,0.695,0.871,0.102,0.0503,0.299,120.029,-6.081,0.0406
+Thanu,Mickey J. Meyer;Anirudh Ravichander;Raghav,Telugu,Romantic,Soul,0.428,0.396,0.0393,1.74e-05,0.373,167.659,-8.083,0.0296
+Poyiraa Mama,Devi Sri Prasad;Dhanush;Bhaskarabhatla,Telugu,Energetic,Dance,0.741,0.589,0.231,5.25e-06,0.455,77.509,-7.395,0.151
+Tu Mera Lover,Bheems Ceciroleo;Chakri;Bhaskarabhatla,Telugu,Happy,Pop,0.77,0.836,0.226,0.0,0.613,133.986,-2.852,0.0732
+Golden Sparrow,G. V. Prakash;Rambabu Gosala;Aswin Satya;Sudheesh Sasikumar;Sublahshini,Telugu,Happy,Pop,0.679,0.863,0.361,0.000321,0.759,112.482,-6.262,0.195
+Yedhee,G. V. Prakash;Rambabu Gosala;Amal C Ajith;Sruthy Sivadas,Telugu,Happy,Pop,0.379,0.606,0.251,0.0,0.379,203.34,-7.459,0.0513
+Prema Velluva,Mickey J. Meyer;Sid Sriram;Nutana Mohan;Krishna Kanth,Telugu,Romantic,Soul,0.491,0.741,0.239,0.0,0.347,144.832,-8.448,0.0454
+Adhi Dha Surprisu,G. V. Prakash;Neeti Mohan;Anurag Kulkarni,Telugu,Happy,Pop,0.633,0.774,0.131,4.57e-06,0.582,112.417,-5.803,0.266
+Premalo,Vijai Bulganin;Anurag Kulkarni;Sameera Bharadwaj;Purnachary,Telugu,Romantic,Soul,0.616,0.704,0.424,2.04e-06,0.704,140.861,-7.054,0.0581
+Shiva Shiva Shankaraa,Vijay Prakash;Stephen Devassy;Ramajogayya Sastry,Telugu,Energetic,Dance,0.496,0.601,0.302,1.13e-05,0.604,110.991,-7.15,0.0712
+Neevalle,Infusion Band;Sid Sriram;Raghu Ram,Telugu,Happy,Pop,0.282,0.648,0.166,0.0,0.459,179.621,-6.232,0.115
+Hilesso Hilessa,Devi Sri Prasad;Nakash Aziz;Shreya Ghoshal;Sreemani,Telugu,Romantic,Soul,0.952,0.511,0.576,0.000227,0.697,116.004,-9.419,0.0607
+Madhuvaramae,Leon James;Sarath Santosh;Srinisha Jayaseelan,Telugu,Energetic,Dance,0.64,0.877,0.226,2.96e-06,0.741,104.746,-5.872,0.106
+NaaNaa Hyraanaa,Thaman S;Karthik;Shreya Ghoshal;Saraswati Putra Ramajogayya Sastry,Telugu,Energetic,Dance,0.744,0.62,0.743,0.00628,0.382,97.976,-7.949,0.0366
+Dabidi Dibidi,Thaman S;Kumara Vagdevi;Kasarla Shyam,Telugu,Energetic,Dance,0.81,0.818,0.134,4.11e-05,0.571,140.04,-6.091,0.187
+Swathi Reddy,Bheems Ceciroleo;Swathi Reddy UK;Suresh Gangula,Telugu,Happy,Pop,0.802,0.917,0.525,1.87e-05,0.849,83.457,-4.102,0.234
+Chinni,Thaman S;Vishal Mishra;Anantha Sriram,Telugu,Romantic,Soul,0.772,0.469,0.441,0.000194,0.616,94.973,-8.557,0.0406
+Meenu,Bheems Ceciroleo;Pranavi Acharya;Anantha Sreeram,Telugu,Romantic,Soul,0.812,0.765,0.618,1.47e-05,0.679,104.027,-4.81,0.176
+Kissik,Sublahshini;Devi Sri Prasad;Chandra Bose,Telugu,Energetic,Dance,0.874,0.831,0.321,0.292,0.727,132.012,-6.341,0.114
+Gango Renuka Thalli,Mahalingam;Devi Sri Prasad;Chandra Bose,Telugu,Energetic,Dance,0.673,0.854,0.639,3.35e-06,0.557,108.145,-10.147,0.111
+Godari Gattu Meedha,Ramana Gogula;Madhupriya;Bheems Ceciroleo;Bhaskarabhatla,Telugu,Happy,Pop,0.883,0.803,0.31,2.95e-05,0.864,139.98,-6.614,0.114
+Peelings,Shankarr Babu Kandukoori;Laxmi Dasa;Devi Sri Prasad;Chandra Bose;Siju Thuravoor,Telugu,Romantic,Soul,0.808,0.777,0.38,0.000207,0.903,137.929,-7.329,0.0743
+Bujji Thalli,Devi Sri Prasad;Javed Ali;Sreemani,Telugu,Romantic,Soul,0.436,0.604,0.414,0.000146,0.676,155.777,-8.901,0.127
+Nijamaa Kalaa,G. V. Prakash;Sreemani;Krishna Tejasvi,Telugu,Romantic,Soul,0.557,0.417,0.587,1.08e-05,0.119,160.038,-11.149,0.0485
+Dheema,Anirudh Ravichander;Vignesh Shivan,Telugu,Romantic,Soul,0.271,0.502,0.375,0.0,0.194,98.092,-7.733,0.0334
+Hey Rangule,G. V. Prakash;Ramya Behara;Anurag Kulkarni;Ramajogayya Sastry,Telugu,Energetic,Dance,0.682,0.588,0.324,9.83e-06,0.466,106.037,-8.718,0.0474
+Nuvve Naku Lokam,Karthik;Vijai Bulganin;Krishna Kanth,Telugu,Romantic,Soul,0.72,0.526,0.773,6.62e-05,0.674,119.942,-8.239,0.0396
+Daavudi,Nakash Aziz;AKASA;Anirudh Ravichander,Telugu,Energetic,Dance,0.801,0.747,0.0352,0.00278,0.576,143.001,-7.035,0.251
+Chuttamalle,Shilpa Rao;Anirudh Ravichander;Ramajogayya Sastry,Telugu,Romantic,Soul,0.677,0.623,0.136,5.24e-06,0.616,145.56,-7.404,0.0797
+Srimathi Garu,G. V. Prakash;Vishal Mishra;Shweta Mohan;Sreemani,Telugu,Romantic,Soul,0.701,0.374,0.59,0.0,0.519,107.443,-12.864,0.0311
+Aa Rojulu Malli Raavu,Karthik;Anudeep Dev;Krishna Kanth,Telugu,Calm,Acoustic,0.72,0.477,0.753,0.0,0.497,120.074,-7.751,0.0334
+Sooseki,Shreya Ghoshal;Devi Sri Prasad;Chandra Bose,Telugu,Energetic,Dance,0.785,0.709,0.221,3.28e-06,0.818,95.04,-6.953,0.0808
+Madam Sir Madam Anthe,Sid Sriram;Kalyan Nayak;Bhaskarabhatla,Telugu,Happy,Pop,0.734,0.827,0.63,0.0,0.652,94.97,-4.918,0.0781
+Cheli Kasiresthunna,Barath Dhanasekar;Abhijith Anilkumar,Telugu,Romantic,Soul,0.511,0.576,0.421,0.0,0.438,155.973,-6.359,0.0309
+Anuvanuvuu,Sunny M.R.;Arijit Singh;Krishna Kanth,Telugu,Happy,Pop,0.228,0.551,0.851,4.81e-05,0.246,178.083,-8.947,0.0467
+Kalyani Vaccha Vacchaa,Mangli;Karthik;Gopi Sundar,Telugu,Romantic,Soul,0.731,0.687,0.39,0.000131,0.527,107.162,-7.931,0.0518
+Nijame Ne Chebutunna,Shekar Chandra;Sid Sriram;Sreemani,Telugu,Romantic,Soul,0.706,0.508,0.654,1.4e-05,0.491,99.013,-9.322,0.0319
+Kurchi Madathapetti,Thaman S;Sri Krishna;Sahithi Chaganti;Mahesh Babu;Saraswati Putra Ramajogayya Sastry,Telugu,Energetic,Dance,0.748,0.958,0.625,0.248,0.864,165.043,-5.737,0.129
+Adigaa,Karthik,Telugu,Romantic,Soul,0.579,0.254,0.911,9.71e-05,0.345,94.044,-11.145,0.0286
+Oh My Baby,Thaman S;Shilpa Rao;Saraswati Putra Ramajogayya Sastry,Telugu,Happy,Pop,0.881,0.734,0.762,0.000231,0.792,115.062,-5.942,0.0528
+Evarevaro,Vishal Mishra;Anantha Sreeram,Telugu,Romantic,Soul,0.474,0.452,0.762,1.58e-06,0.253,76.942,-9.176,0.0396
+Ramana Aei,Thaman S;Kanakavva;Mahesh Babu,Telugu,Happy,Pop,0.693,0.885,0.302,5.3e-06,0.726,145.14,-4.039,0.153
+Dum Masala,Thaman S;Sanjith Hegde;Saraswati Putra Ramajogayya Sastry,Telugu,Energetic,Dance,0.779,0.884,0.473,4.97e-05,0.82,98.974,-7.333,0.0696
+Sammohanuda,Shreya Ghoshal,Telugu,Romantic,Soul,0.768,0.77,0.655,0.0,0.585,105.103,-7.879,0.237
+Sweety,Siddharth Mahadevan;Rabbit Mac;Thaman S;Varikuppala Yadagiri,Telugu,Happy,Pop,0.748,0.55,0.745,0.0149,0.784,88.973,-10.285,0.0685
+Ammayi,Raghav Chaitanya;Anantha Sreeram;Pritam,Telugu,Happy,Pop,0.412,0.694,0.66,1.4e-05,0.689,187.911,-5.002,0.0323
+Gaaju Bomma,Hesham Abdul Wahab,Telugu,Romantic,Soul,0.369,0.348,0.956,1.48e-05,0.379,159.869,-9.686,0.0305
+Uyyaalo Uyyaala,Thaman S;S.P. Charan,Telugu,Happy,Pop,0.656,0.698,0.482,1.83e-06,0.787,146.368,-6.702,0.0724
+Samayama,Anurag Kulkarni;Sithara Krishnakumar;Hesham Abdul Wahab,Telugu,Romantic,Soul,0.706,0.751,0.623,0.0,0.5,112.962,-5.196,0.0445
+Nuvu Simhame,A.R. Rahman;Anurag Kulkarni,Telugu,Energetic,Dance,0.604,0.501,0.43,9.1e-06,0.51,142.27,-9.039,0.0331
+Na Roja Nuvve,Hesham Abdul Wahab,Telugu,Romantic,Soul,0.668,0.687,0.31,0.0,0.68,95.025,-6.546,0.038
+Suttamla Soosi,Yuvan Shankar Raja;Anurag Kulkarni;Sri Harsha Emani,Telugu,Happy,Pop,0.746,0.712,0.0544,0.0,0.804,121.954,-7.197,0.0557
+Aradhya,Hesham Abdul Wahab;Chinmayi,Telugu,Romantic,Soul,0.608,0.73,0.642,0.000102,0.378,107.962,-5.687,0.0358
+Almost Padipoyindhe Pilla,Leon James;Adithya RK,Telugu,Romantic,Soul,0.528,0.853,0.456,0.0,0.934,111.983,-6.398,0.256
+Jai Balayya Mass Anthem,Thaman S;Kareemullah,Telugu,Energetic,Dance,0.609,0.964,0.582,5.64e-05,0.831,79.026,-5.844,0.213
+Urike Urike,MM Sreelekha;Sid Sriram;Ramya Behara,Telugu,Romantic,Soul,0.567,0.369,0.377,0.0,0.179,113.341,-9.413,0.0453
+Inthandham,Vishal Chandrashekhar;S.P. Charan;Krishna Kanth,Telugu,Romantic,Soul,0.669,0.371,0.667,0.0,0.628,99.931,-9.925,0.059
+Kumkumala,Pritam;Sid Sriram;Chandra Bose,Telugu,Romantic,Soul,0.584,0.614,0.662,0.000363,0.409,94.009,-7.191,0.032
+Kalaavathi,Thaman S;Sid Sriram,Telugu,Energetic,Dance,0.392,0.574,0.627,0.0,0.446,65.528,-5.744,0.0336
+Sirivennela,Anurag Kulkarni;Mickey J. Meyer,Telugu,Romantic,Soul,0.504,0.639,0.814,0.00578,0.764,114.672,-10.265,0.0356
+Nagumomu Thaarale,Sid Sriram;Justin Prabhakaran,Telugu,Romantic,Soul,0.61,0.399,0.479,0.0,0.281,129.957,-9.778,0.0384
+Baguntundhi Nuvvu Navvithe,Shekar Chandra;Sid Sriram;Nutana Mohan;Bhaskarabhatla,Telugu,Romantic,Soul,0.76,0.443,0.504,0.000797,0.632,123.959,-9.128,0.0426
+Leharaayi,Sid Sriram,Telugu,Happy,Pop,0.78,0.608,0.245,4.14e-05,0.476,91.975,-7.62,0.061
+Antha Ishtam,K. S. Chithra,Telugu,Energetic,Dance,0.491,0.563,0.884,0.0197,0.659,151.687,-7.23,0.0516
+Srivalli,Sid Sriram,Telugu,Energetic,Dance,0.82,0.581,0.494,0.0,0.681,106.965,-5.655,0.0438
+Premantey Enti,Haricharan;Shweta Pandit,Telugu,Romantic,Soul,0.809,0.676,0.672,2.53e-06,0.728,124.014,-9.743,0.0798
+Madhura Nagari,Sreenidhi Nayana Nair;Kala Bhairava,Telugu,Happy,Pop,0.731,0.637,0.42,2.53e-05,0.473,81.989,-9.253,0.0784
+Chitti,Ram Miriyala;Radhan;Ramajogayya Sastry,Telugu,Happy,Pop,0.572,0.679,0.246,0.0,0.838,208.196,-7.239,0.536
+Sandalle Sandalle,Mickey J. Meyer;Anurag Kulkarni;Mohana Bhogaraju;Sanapati Bharadwaj Patrudu,Telugu,Romantic,Soul,0.673,0.845,0.471,1.05e-06,0.812,84.022,-6.584,0.0431
+Puttene Prema,Ram Miriyala,Telugu,Romantic,Soul,0.797,0.61,0.554,0.000963,0.756,95.134,-9.074,0.157
+Vastunna Vachestunna,Shreya Ghoshal;Amit Trivedi;Anurag Kulkarni,Telugu,Energetic,Dance,0.624,0.386,0.544,0.0047,0.269,180.166,-10.502,0.0764
+Nee Kannu Neeli Samudram,Javed Ali;Devi Sri Prasad,Telugu,Romantic,Soul,0.809,0.665,0.469,1.08e-05,0.959,140.96,-5.495,0.036
+Manasa Manasa - Telugu,Sid Sriram;Gopi Sundar,Telugu,Romantic,Soul,0.653,0.577,0.379,9.31e-05,0.358,113.108,-6.858,0.0374
+Manasu Maree,Amit Trivedi;Shashaa Tirupati;Yazin Nizar,Telugu,Happy,Pop,0.695,0.502,0.767,0.00416,0.511,120.076,-6.552,0.0315
+Ay Pilla,Haricharan,Telugu,Happy,Pop,0.503,0.554,0.35,1.43e-05,0.386,140.003,-12.085,0.0356
+Neeli Neeli Aakasam,Sid Sriram;Sunitha;Anup Rubens;Chandra Bose,Telugu,Romantic,Soul,0.678,0.694,0.674,0.0,0.631,95.072,-4.865,0.0866
+Life Of Ram,Govind Vasantha;Pradeep Kumar,Telugu,Calm,Acoustic,0.661,0.559,0.207,0.000119,0.388,90.008,-8.829,0.0505
+Oo Baava,Hari Teja;Satya Yamini;Mohana Bhogaraju;Thaman S;KK,Telugu,Happy,Pop,0.582,0.73,0.36,0.00959,0.485,176.008,-7.058,0.0772
+Buttabomma,Armaan Malik,Telugu,Romantic,Soul,0.666,0.644,0.753,0.000262,0.89,115.1,-8.964,0.145
+Samajavaragamana,Sid Sriram,Telugu,Calm,Acoustic,0.568,0.663,0.91,4.82e-05,0.808,165.203,-6.179,0.0345
+Undipova,Spoorthi Jithender,Telugu,Romantic,Soul,0.599,0.51,0.487,0.0,0.524,96.044,-7.519,0.0255
+Ninnu Chuse Anandamlo,Anirudh Ravichander;Sid Sriram;Anantha Sriram,Telugu,Romantic,Soul,0.68,0.729,0.249,1.35e-05,0.412,139.959,-5.008,0.0486
+Hoyna Hoyna,Anirudh Ravichander;Inno Genga;Anantha Sriram,Telugu,Romantic,Soul,0.712,0.725,0.188,1.14e-06,0.491,97.013,-7.167,0.0444
+Ye Chota Nuvvunna,Guru Randhawa;Tulsi Kumar;Krishna Kanth,Telugu,Happy,Pop,0.725,0.675,0.116,4.39e-05,0.641,92.017,-6.225,0.0444
+Kadalalle,Sid Sriram;Aishwarya Ravichandran;Justin Prabhakaran;Rehman,Telugu,Romantic,Soul,0.352,0.296,0.848,1.2e-06,0.49,96.394,-9.379,0.0291
+Gira Gira Gira,Gowtham Bharadwaj;Yamini Ghantasala;Justin Prabhakaran;Rehman,Telugu,Calm,Acoustic,0.77,0.472,0.565,2.71e-06,0.659,139.924,-7.401,0.0377
+Naalo Maimarapu,Mohana Bhogaraju,Telugu,Calm,Acoustic,0.724,0.292,0.787,0.216,0.67,87.989,-11.83,0.0385
+Choti Choti Baatein,Devi Sri Prasad,Telugu,Happy,Pop,0.901,0.587,0.585,3.02e-05,0.814,92.026,-6.837,0.0579
+Arerey Manasa,Vivek Sagar;Sid Sriram;Kittu Vissapragada,Telugu,Romantic,Soul,0.267,0.55,0.365,0.000337,0.423,89.121,-7.417,0.0352
+Adhento Gaani Vunnapaatuga,Anirudh Ravichander,Telugu,Happy,Pop,0.468,0.725,0.123,0.0,0.316,79.024,-5.103,0.0447
+Prema Vennela,Devi Sri Prasad;Sudharshan Ashok;Sreemani,Telugu,Happy,Pop,0.673,0.63,0.534,2.05e-05,0.744,80.002,-8.748,0.0338
+Priyathama Priyathama,Chinmayi,Telugu,Romantic,Soul,0.71,0.529,0.743,0.00577,0.505,130.036,-9.729,0.0391
+Anaganaganaga,Armaan Malik,Telugu,Energetic,Dance,0.667,0.85,0.651,0.0895,0.744,105.039,-5.909,0.0312
+Maate Vinadhuga,Sid Sriram,Telugu,Calm,Acoustic,0.631,0.582,0.216,0.0,0.493,159.959,-9.367,0.0536
+Undiporaadhey,Sid Sriram,Telugu,Romantic,Soul,0.685,0.24,0.789,3.97e-06,0.577,177.706,-8.65,0.0397
+Emo Emo Emo,Sid Sriram;Ramya Behara,Telugu,Happy,Pop,0.183,0.405,0.844,0.0,0.279,178.705,-6.293,0.029
+Asha Pasham,Anurag Kulkarni,Telugu,Calm,Acoustic,0.469,0.439,0.803,0.0,0.531,179.474,-8.204,0.0413
+Yenti Yenti,Chinmayi,Telugu,Romantic,Soul,0.752,0.538,0.285,0.000258,0.489,75.007,-6.795,0.0483
+Egiregire,Sid Sriram;Lipsika,Telugu,Happy,Pop,0.646,0.741,0.521,0.0,0.537,88.468,-5.215,0.0498
+Yentha Sakkagunnave,Devi Sri Prasad,Telugu,Romantic,Soul,0.883,0.553,0.498,1.11e-05,0.667,132.058,-8.468,0.068
+Inkem Inkem Inkem Kaavaale,Gopi Sundar;Sid Sriram,Telugu,Romantic,Soul,0.81,0.523,0.422,0.0,0.6,136.951,-5.567,0.0479
+Vachindamma,Gopi Sundar;Sid Sriram,Telugu,Romantic,Soul,0.821,0.6,0.49,1.74e-05,0.796,123.919,-6.308,0.0326
+Aagi Aagi,Anurag Kulkarni;Manisha Eerabathini,Telugu,Happy,Pop,0.587,0.411,0.574,1.79e-05,0.609,133.066,-8.245,0.0336
+Bharat Ane Nenu (The Song Of Bharat),David Simon;Devi Sri Prasad;Ramajogayya Sastry,Telugu,Energetic,Dance,0.715,0.633,0.498,0.0275,0.578,119.997,-7.373,0.0276
+Ide Kalala Vunnadhe,Andrea Jeremiah;Devi Sri Prasad;Ramajogayya Sastry,Telugu,Happy,Pop,0.852,0.719,0.392,0.00346,0.966,127.02,-3.919,0.0358
+Beautiful Love,Armaan Malik;Chaitra Ambadipudi,Telugu,Romantic,Soul,0.661,0.534,0.654,0.0152,0.785,75.018,-8.432,0.0504
+Allasani Vaari,Shreya Ghoshal,Telugu,Happy,Pop,0.597,0.739,0.654,0.000361,0.587,171.985,-6.636,0.0947
+Toliprema,Kala Bhairava,Telugu,Romantic,Soul,0.467,0.701,0.827,0.0,0.264,125.923,-5.706,0.0384
+Pillaa Raa,Anurag Kulkarni,Telugu,Romantic,Soul,0.414,0.591,0.623,9.94e-06,0.62,185.922,-7.568,0.136
+Mandaara,Shreya Ghoshal,Telugu,Romantic,Soul,0.56,0.602,0.489,0.0,0.349,86.029,-7.859,0.0428
+Evare,Vijay Yesudas,Telugu,Romantic,Soul,0.462,0.456,0.773,0.0,0.403,82.499,-11.408,0.0302
+Naatu Naatu,Rahul Sipligunj;Kala Bhairava;M. M. Keeravaani;Chandra Bose,Telugu,Energetic,Dance,0.405,0.988,0.355,0.113,0.703,160.052,-3.843,0.0992
+Massa Massa,A.R. Rahman;Adithya RK;Vivek,Tamil,Energetic,Dance,0.641,0.778,0.216,0.00213,0.549,139.981,-7.289,0.0431
+Chikiri Chikiri,A.R. Rahman;A. R. Ameen;Vivek,Tamil,Happy,Pop,0.817,0.775,0.197,0.0,0.731,115.009,-6.678,0.101
+Hellallallo,A.R. Rahman;Andrea Jeremiah;Rakshita Suresh;Kavinger Snekan,Tamil,Energetic,Dance,0.803,0.72,0.0331,0.0,0.49,125.0,-5.536,0.0585
+Athu Thalore,Sai Abhyankkar;Ananya Chakraborty;Adesh Krishna,Tamil,Energetic,Dance,0.542,0.786,0.295,0.000216,0.311,129.63,-5.581,0.0381
+Goindhamma,Hiphop Tamizha;Kaushik Krish;Gana Vinoth;Gana Ulagam Dharani;Gana Sudhakar,Tamil,Energetic,Dance,0.566,0.969,0.415,0.0,0.862,139.968,-4.851,0.356
+Raga of Revenge,Anirudh Ravichander,Tamil,Energetic,Dance,0.53,0.919,0.191,0.00437,0.143,119.977,-4.34,0.0812
+Karuppa Kooda Va,Sai Abhyankkar;V.M. Mahalingam;Pa. Vijay,Tamil,Romantic,Soul,0.46,0.745,0.0313,0.000388,0.57,131.777,-7.663,0.264
+Vari Vari,Dhee;Santhosh,Tamil,Romantic,Soul,0.805,0.522,0.677,6.92e-05,0.695,120.667,-6.66,0.217
+Raathu Raasan,Sai Abhyankkar;V.M. Mahalingam;Paal Dabba;Vivek,Tamil,Energetic,Dance,0.598,0.802,0.302,5.69e-05,0.663,113.009,-6.643,0.179
+Dheema,Anirudh Ravichander;Vignesh Shivan,Tamil,Romantic,Soul,0.46,0.499,0.371,0.0,0.199,97.976,-7.734,0.0295
+Adaavadi,Anirudh Ravichander;Mathichiyam Bala;Rokesh;Heisenberg;Vignesh Shivan,Tamil,Energetic,Dance,0.745,0.906,0.347,9.29e-06,0.83,87.49,-4.013,0.245
+Naanga Naalu Peru,Sai Abhyankkar;Silambarasan TR;Asal Kolaar;Arun Srinivasan,Tamil,Energetic,Dance,0.555,0.933,0.156,3.05e-06,0.825,112.44,-3.822,0.233
+Aasa Pulla,G. V. Prakash;Ken Karunaas;Eshwar,Tamil,Romantic,Soul,0.852,0.513,0.735,5.61e-06,0.845,125.067,-8.865,0.0462
+Aaja Raja,Anirudh Ravichander;Chintu,Tamil,Energetic,Dance,0.756,0.961,0.424,0.0366,0.954,127.168,-2.311,0.221
+Mutta Kalakki,G. V. Prakash;Ken Karunaas,Tamil,Happy,Pop,0.836,0.624,0.651,5.26e-05,0.952,130.066,-8.884,0.161
+Oru Pere Varalaaru,Anirudh Ravichander;Vishal Mishra;Vivek,Tamil,Energetic,Dance,0.613,0.935,0.0147,0.0,0.367,113.015,-4.281,0.0628
+Thalapathy Kacheri,Anirudh Ravichander;Thalapathy Vijay;Arivu,Tamil,Energetic,Dance,0.756,0.961,0.179,0.0,0.693,142.028,-2.362,0.342
+God Mode,Sai Abhyankkar;Gana Muthu;Vishnu Edavan,Tamil,Energetic,Dance,0.583,0.882,0.185,0.0,0.397,78.649,-4.194,0.265
+Singari,Sai Abhyankkar;Pradeep Ranganathan;Sai Smriti;Semv.iii,Tamil,Romantic,Soul,0.853,0.761,0.21,0.0,0.86,120.033,-5.383,0.18
+Oorum Blood,Sai Abhyankkar;Paal Dabba;Bhumi;Deepthi Suresh,Tamil,Energetic,Dance,0.698,0.631,0.356,0.0,0.515,129.987,-8.706,0.0522
+Monica,Anirudh Ravichander;Sublahshini;Asal Kolaar,Tamil,Happy,Pop,0.82,0.765,0.0722,5.6e-06,0.608,140.101,-4.949,0.192
+Salambala,Anirudh Ravichander;Sai Abhyankkar;Super Subu,Tamil,Happy,Pop,0.705,0.862,0.125,2.38e-06,0.504,160.019,-7.363,0.36
+Powerhouse,Anirudh Ravichander;Arivu,Tamil,Energetic,Dance,0.739,0.958,0.0673,8.7e-06,0.866,169.014,-4.31,0.179
+Pathikichu,Anirudh Ravichander;Yogi Sekar;Amogh Balaji,Tamil,Energetic,Dance,0.631,0.865,0.0975,0.0,0.65,76.073,-4.096,0.254
+Hukum Reloaded,Anirudh Ravichander,Tamil,Energetic,Dance,0.57,0.889,0.0146,2.91e-06,0.373,101.909,-3.497,0.28
+Vazhithunaiye,Leon James;Sid Sriram;Sanjana Kalmanje,Tamil,Romantic,Soul,0.652,0.889,0.298,0.0,0.71,104.848,-5.434,0.137
+Vaa Kannamma,Hesham Abdul Wahab;Uthara Unnikrishnan;Vignesh Srikanth,Tamil,Romantic,Soul,0.624,0.856,0.367,0.000818,0.711,130.013,-7.014,0.133
+Yedi,G. V. Prakash;Vivek;Dhanush;Jonita Gandhi,Tamil,Romantic,Soul,0.645,0.526,0.302,1.1e-05,0.338,101.997,-8.298,0.0249
+Uyirey,G. V. Prakash;Nakul Abhyankar;Ramya Bhat Abhyankar;Vivek,Tamil,Romantic,Soul,0.496,0.501,0.164,0.0147,0.204,139.931,-11.105,0.0292
+Hey Minnale,G. V. Prakash;Haricharan;Shweta Mohan;Karthik Netha,Tamil,Romantic,Soul,0.683,0.609,0.263,0.0,0.423,106.024,-8.657,0.0383
+Manasilaayo,Anirudh Ravichander;Malaysia Vasudevan;Deepthi Suresh;Yugendran Vasudevan,Tamil,Happy,Pop,0.701,0.928,0.018,0.00293,0.451,150.889,-3.029,0.286
+Golden Sparrow,G. V. Prakash;Arivu;Dhanush;Sublahshini,Tamil,Happy,Pop,0.92,0.851,0.322,0.00242,0.779,112.499,-6.24,0.146
+Thenkizhakku,Santhosh Narayanan;Dhee;Yugabharathi,Tamil,Calm,Acoustic,0.763,0.573,0.141,0.032,0.356,96.03,-6.743,0.117
+Adangaatha Asuran,A.R. Rahman;Dhanush,Tamil,Energetic,Dance,0.729,0.812,0.206,3.26e-05,0.725,142.514,-5.24,0.0768
+Come Back Indian,Anirudh Ravichander,Tamil,Energetic,Dance,0.786,0.905,0.0335,0.0,0.357,114.98,-5.672,0.132
+Water Packet,A.R. Rahman;Santhosh Narayanan;Shweta Mohan;Gana Kadhar,Tamil,Happy,Pop,0.82,0.661,0.241,0.0,0.953,94.979,-6.868,0.151
+Paaraa,Anirudh Ravichander;Shruthika Samudhrala,Tamil,Energetic,Dance,0.602,0.945,0.318,8.79e-05,0.28,116.889,-6.63,0.116
+Badass,Anirudh Ravichander;Vishnu Edavan,Tamil,Energetic,Dance,0.623,0.872,0.00735,0.0,0.545,93.019,-5.192,0.0817
+Unakku Thaan,Santhosh Narayanan;Dhvani Kailas,Tamil,Romantic,Soul,0.578,0.389,0.875,1.28e-06,0.559,139.64,-5.439,0.0304
+Railin Oligal,Govind Vasantha;Pradeep Kumar;Shakthisree Gopalan,Tamil,Calm,Acoustic,0.402,0.534,0.518,1.29e-05,0.491,115.575,-9.397,0.0565
+Hayyoda,Anirudh Ravichander;Priya Mali,Tamil,Romantic,Soul,0.576,0.841,0.497,0.00559,0.457,95.149,-5.428,0.0773
+Hukum,Anirudh Ravichander;Super Subu,Tamil,Energetic,Dance,0.723,0.892,0.102,0.0,0.533,101.996,-5.758,0.164
+Kaavaalaa,Anirudh Ravichander;Shilpa Rao;Arunraja Kamaraj,Tamil,Happy,Pop,0.844,0.759,0.0386,0.0731,0.479,131.913,-6.829,0.0498
+Naa Ready,Anirudh Ravichander;Vijay;Asal Kolaar;Vishnu Edavan,Tamil,Energetic,Dance,0.726,0.805,0.081,0.00784,0.572,87.956,-5.576,0.153
+Nira,Nivas K Prasanna;Sid Sriram;Gautham Vasudev Menon;Malvi Sundaresan,Tamil,Romantic,Soul,0.671,0.766,0.143,1.33e-06,0.56,88.013,-5.048,0.0468
+Urugi Urugi,Siddhu Kumar;Vignesh Ramakrishna;Anand Aravindakshan,Tamil,Romantic,Soul,0.331,0.507,0.825,1.11e-06,0.482,107.874,-7.057,0.0304
+Naan Gaali,Sean Roldan;Mohan Rajan,Tamil,Romantic,Soul,0.565,0.58,0.341,0.0,0.514,84.874,-7.93,0.0515
+Nee Singam Dhan,A.R. Rahman;Sid Sriram;Vivek,Tamil,Energetic,Dance,0.539,0.534,0.23,4.83e-05,0.435,142.461,-8.31,0.0306
+Bloody Sweet,Anirudh Ravichander;Siddharth Basrur;Heisenberg,Tamil,Energetic,Dance,0.511,0.683,0.00442,0.00516,0.254,123.85,-6.484,0.0427
+Thee Thalapathy,Silambarasan TR;Thaman S,Tamil,Energetic,Dance,0.674,0.907,0.567,0.0,0.828,130.011,-5.078,0.122
+Ranjithame,Thalapathy Vijay;M.M.Manasi;Thaman S,Tamil,Energetic,Dance,0.545,0.98,0.666,0.00709,0.658,124.96,-6.464,0.129
+Mallipoo,A.R. Rahman;Madhushree,Tamil,Romantic,Soul,0.715,0.654,0.196,0.000117,0.762,175.589,-7.266,0.336
+Life of Pazham,Anirudh Ravichander,Tamil,Calm,Acoustic,0.503,0.665,0.124,0.000155,0.597,174.974,-6.302,0.0801
+Megham Karukatha,Dhanush;Anirudh Ravichander,Tamil,Romantic,Soul,0.429,0.614,0.513,0.000316,0.743,149.966,-6.573,0.0709
+Thaai Kelavi,Dhanush;Anirudh Ravichander,Tamil,Happy,Pop,0.661,0.92,0.0352,1.4e-05,0.494,82.508,-3.469,0.188
+Private Party,Anirudh Ravichander;Jonita Gandhi;Sivakarthikeyan,Tamil,Happy,Pop,0.862,0.886,0.184,1.33e-06,0.896,124.031,-5.423,0.123
+Dippam Dappam,Anirudh Ravichander;Anthony Daasan;Vignesh Shivan,Tamil,Happy,Pop,0.827,0.717,0.0908,0.000523,0.772,123.987,-7.755,0.111
+Beast Mode,Anirudh Ravichander,Tamil,Energetic,Dance,0.584,0.847,0.00105,0.000525,0.371,170.983,-5.106,0.0933
+Arabic Kuthu,Anirudh Ravichander;Jonita Gandhi,Tamil,Happy,Pop,0.608,0.757,0.259,0.00216,0.625,124.078,-6.945,0.164
+Bae,Anirudh Ravichander;Adithya RK;Vignesh Shivan,Tamil,Romantic,Soul,0.697,0.663,0.0701,1.04e-05,0.407,96.968,-7.246,0.0486
+Evanda Enakku Custody,Santhosh Narayanan;Vivek,Tamil,Energetic,Dance,0.756,0.795,0.014,3.16e-05,0.855,104.61,-4.679,0.397
+Naan Pizhai,Anirudh Ravichander;Ravi G;Shashaa Tirupati;Vignesh Shivan,Tamil,Sad,Blues,0.401,0.488,0.6,0.0,0.455,149.951,-8.417,0.0288
+Oo Solriya Oo Oo Solriya,Devi Sri Prasad;Andrea Jeremiah;Viveka,Tamil,Happy,Pop,0.904,0.706,0.447,0.0851,0.486,128.038,-6.717,0.0846
+Adiye,Dhibu Ninan Thomas;Kapil Kapilan,Tamil,Romantic,Soul,0.707,0.453,0.446,0.0,0.559,90.064,-7.817,0.147
+Cute Ponnu,Anirudh Ravichander;Vivek Siva,Tamil,Romantic,Soul,0.75,0.813,0.254,0.0,0.687,100.022,-5.871,0.132
+Saami Saami,Devi Sri Prasad;Rajalakshmi Senthiganesh;Viveka,Tamil,Happy,Pop,0.814,0.806,0.271,0.000241,0.869,139.799,-6.461,0.296
+Soul of Doctor,Anirudh Ravichander;Niranjana Ramanan,Tamil,Energetic,Dance,0.473,0.837,0.0968,0.912,0.212,97.261,-7.101,0.0336
+Two Two Two,Anirudh Ravichander;Sunidhi Chauhan;Sanjana Kalmanje;Vignesh Shivan,Tamil,Happy,Pop,0.821,0.69,0.0202,0.00398,0.648,140.171,-4.981,0.187
+Bodhai Kaname,Vishal Chandrashekhar;Anirudh Ravichander;Shashaa Tirupati,Tamil,Romantic,Soul,0.516,0.405,0.152,3.44e-06,0.267,160.047,-12.327,0.0424
+Thooriga,Karthik,Tamil,Calm,Acoustic,0.662,0.688,0.0422,0.000918,0.365,102.95,-9.019,0.0413
+Mudhal Nee Mudivum Nee Title Track,Darbuka Siva;Sid Sriram;Thamarai,Tamil,Sad,Blues,0.556,0.521,0.641,0.000543,0.353,127.947,-10.806,0.0321
+Master the Blaster,Anirudh Ravichander;Bjorn Surrao,Tamil,Energetic,Dance,0.756,0.816,0.3,0.0,0.899,100.04,-1.418,0.0972
+Nenjame,Anirudh Ravichander,Tamil,Romantic,Soul,0.45,0.647,0.26,5.8e-05,0.122,139.933,-9.067,0.0835
+Rakita Rakita Rakita,Santhosh Narayanan;Dhanush;Dhee;Vivek,Tamil,Happy,Pop,0.79,0.74,0.581,0.000165,0.948,133.526,-7.505,0.168
+Kaattu Payale,G. V. Prakash;Dhee;Snehan,Tamil,Romantic,Soul,0.7,0.631,0.325,0.000246,0.49,78.924,-8.377,0.212
+Chellamma,Anirudh Ravichander;Jonita Gandhi;Sivakarthikeyan,Tamil,Happy,Pop,0.498,0.679,0.256,0.000325,0.743,99.702,-7.252,0.214
+Kaathodu Kaathanen,G. V. Prakash;Dhanush;Aditi Rao Hydari,Tamil,Romantic,Soul,0.368,0.174,0.739,0.000262,0.326,80.06,-17.293,0.0327
+En Iniya Thanimaye,D. Imman;Sid Sriram;Madhan Karky,Tamil,Sad,Blues,0.598,0.743,0.0948,0.0,0.468,85.04,-5.112,0.0341
+Vaathi Raid,Anirudh Ravichander;Arivu,Tamil,Energetic,Dance,0.806,0.93,0.253,1.94e-05,0.666,100.016,-3.404,0.132
+Andha Kanna Paathaakaa,Anirudh Ravichander;Yuvan Shankar Raja;Vignesh Shivan,Tamil,Romantic,Soul,0.747,0.86,0.301,0.0383,0.625,90.445,-4.071,0.279
+Dharala Prabhu Title Track,Anirudh Ravichander;Vignesh Shivan,Tamil,Happy,Pop,0.723,0.908,0.146,0.0,0.664,133.02,-3.103,0.234
+Unnaal Penne,Inno Genga,Tamil,Romantic,Soul,0.444,0.773,0.445,0.000107,0.762,110.588,-5.652,0.0453
+Vaathi Coming,Anirudh Ravichander;Gana Balachandar,Tamil,Energetic,Dance,0.649,0.947,0.218,0.383,0.579,164.943,-4.087,0.26
+Kutti Story,Anirudh Ravichander;Vijay;Arunraja Kamaraj,Tamil,Happy,Pop,0.694,0.557,0.202,1.35e-06,0.78,104.759,-6.134,0.102
+Kadhaippoma,Leon James;Sid Sriram;Ko Sesha,Tamil,Romantic,Soul,0.575,0.577,0.451,3.98e-06,0.157,90.012,-6.674,0.0432
+Chill Bro,Dhanush;Vivek - Mervin,Tamil,Happy,Pop,0.73,0.904,0.18,0.000348,0.464,160.07,-4.223,0.247
+Muqabla,Yash Narvekar;Parampara Tandon;Tanishk Bagchi,Tamil,Happy,Pop,0.804,0.921,0.0231,2.06e-06,0.501,120.002,-3.036,0.0884
+Dhom Dhom,Hiphop Tamizha;Sanjith Hegde,Tamil,Happy,Pop,0.651,0.941,0.277,2.22e-06,0.555,89.993,-3.542,0.147
+Breakup Song,Hiphop Tamizha,Tamil,Sad,Blues,0.43,0.96,0.0859,0.0,0.454,151.92,-2.721,0.419
+Singappenney,A.R. Rahman;Shashaa Tirupati,Tamil,Energetic,Dance,0.741,0.653,0.185,1.33e-05,0.525,140.029,-8.561,0.0751
+Bad Boy,Badshah;Benny Dayal;Sunitha Sarathy,Tamil,Energetic,Dance,0.879,0.845,0.258,0.00247,0.556,105.014,-4.763,0.19
+Takkunu Takkunu,Hiphop Tamizha;Anirudh Ravichander,Tamil,Happy,Pop,0.811,0.587,0.0829,0.0,0.758,110.027,-10.091,0.0872
+Thaarame Thaarame,Sid Sriram;Ghibran,Tamil,Romantic,Soul,0.594,0.53,0.677,0.0,0.32,139.878,-6.491,0.0343
+Kerala Song,Hiphop Tamizha,Tamil,Happy,Pop,0.524,0.947,0.163,0.0,0.653,190.013,-2.6,0.258
+Inayae,Sid Sriram;Padmalatha,Tamil,Romantic,Soul,0.522,0.603,0.821,3.64e-05,0.545,91.995,-5.994,0.0275
+Kannamma,Sam C.S.;Anirudh Ravichander,Tamil,Romantic,Soul,0.729,0.695,0.522,0.000621,0.599,127.992,-8.524,0.0312
+Single Pasanga,Hiphop Tamizha;Gana Balachandar;Gana Ulagam Dharani;Arivu,Tamil,Happy,Pop,0.751,0.895,0.21,0.0,0.866,138.046,-3.268,0.205
+Marana Mass,Anirudh Ravichander;S. P. Balasubrahmanyam;Vivek,Tamil,Energetic,Dance,0.471,0.873,0.47,8.13e-05,0.737,78.434,-5.503,0.373
+Top Tucker,A.R. Rahman;Mohit Chauhan,Tamil,Happy,Pop,0.721,0.657,0.0322,0.00109,0.454,132.97,-8.304,0.0319
+OMG Ponnu,A.R. Rahman;Sid Sriram;Jonita Gandhi,Tamil,Happy,Pop,0.809,0.714,0.00169,0.136,0.514,130.011,-9.555,0.0342
+The Life of Ram,Govind Vasantha;Pradeep Kumar,Tamil,Sad,Blues,0.496,0.488,0.277,2.39e-06,0.347,83.945,-9.799,0.0306
+Kaathalae Kaathalae,Govind Vasantha;Chinmayi,Tamil,Romantic,Soul,0.301,0.248,0.926,0.0373,0.0689,94.637,-12.885,0.0332
+Orasaadha,Vivek - Mervin;Ku Karthik,Tamil,Romantic,Soul,0.587,0.776,0.141,0.0,0.606,159.906,-4.892,0.0807
+Sandakkaari,D. Imman;Vandana Srinivasan,Tamil,Romantic,Soul,0.781,0.832,0.0838,0.0,0.959,133.945,-4.023,0.0607
+Iraiva,Anirudh Ravichander;Jonita Gandhi,Tamil,Sad,Blues,0.571,0.729,0.198,0.0,0.378,140.062,-5.603,0.0481
+Laali Laali,Ghibran;Sathyaprakash;Pragathi Guruprasad,Tamil,Romantic,Soul,0.719,0.62,0.738,9.89e-05,0.258,124.434,-8.439,0.0284
+Sodakku,Anirudh Ravichander;Anthony Daasan,Tamil,Happy,Pop,0.741,0.9,0.345,0.00406,0.665,159.836,-3.634,0.268
+Neethanae,A.R. Rahman;Shreya Ghoshal;Vivek,Tamil,Romantic,Soul,0.57,0.442,0.716,0.000788,0.53,73.963,-9.656,0.043
+Aalaporaan Thamizhan,A.R. Rahman;Kailash Kher;Sathyaprakash;Deepak Blue;Pooja AV;Vivek,Tamil,Energetic,Dance,0.699,0.811,0.262,0.00155,0.736,135.966,-7.087,0.0561
+Yaanji,Anirudh Ravichander;Sam C.S.;Shakthisree Gopalan,Tamil,Romantic,Soul,0.692,0.624,0.368,0.0,0.487,132.896,-6.492,0.0337
+Karuppu Vellai,Sivam;Sam C.S.,Tamil,Energetic,Dance,0.425,0.595,0.437,0.000826,0.0892,109.91,-8.296,0.0533
+Vaadi Pulla Vaadi,Hiphop Tamizha,Tamil,Romantic,Soul,0.472,0.937,0.375,0.000101,0.324,179.999,-5.464,0.0639
+Mazhaikkulle,Haricharan;Shreya Ghoshal,Tamil,Calm,Acoustic,0.68,0.679,0.676,5.71e-05,0.118,99.983,-6.627,0.0322
+Sirukki Vaasam,Santhosh Narayanan;Anand Aravindakshan;Shweta Mohan;Vivek,Tamil,Romantic,Soul,0.571,0.544,0.502,0.0,0.375,129.869,-6.555,0.0507
+Ei Suzhali,Santhosh Narayanan;Vijaynarain;Vivek,Tamil,Romantic,Soul,0.797,0.279,0.781,0.000101,0.813,180.066,-8.947,0.423
+Konjam,Armaan Malik,Tamil,Romantic,Soul,0.485,0.422,0.901,0.0398,0.309,121.908,-8.266,0.0337
+Sirikkadhey,Anirudh Ravichander;Arjun Kanungo;Srinidhi Venkatesh;Vignesh Shivan,Tamil,Romantic,Soul,0.632,0.629,0.151,0.00382,0.456,87.998,-7.392,0.0354
+Senjitaley,Anirudh Ravichander;Vignesh Shivan,Tamil,Happy,Pop,0.655,0.941,0.476,3.22e-06,0.344,88.073,-5.185,0.14
+Aval,Santhosh Narayanan;Pradeep Kumar;Priya Hemesh;Vivek,Tamil,Romantic,Soul,0.324,0.457,0.271,2.65e-05,0.225,99.902,-8.683,0.0336
+En Jeevan,G. V. Prakash;Hariharan;Saindhavi;Vaikom Vijayalakshmi,Tamil,Romantic,Soul,0.393,0.29,0.552,3.84e-06,0.296,179.779,-9.136,0.0385
+Chella Kutti,G. V. Prakash;Vijay;Neeti Mohan,Tamil,Romantic,Soul,0.691,0.737,0.355,8.96e-05,0.679,140.05,-5.648,0.102
+Konji Pesida Venaam,Nivas K Prasanna;K. S. Chithra;Sriram Parthasarathy,Tamil,Romantic,Soul,0.756,0.661,0.187,6.26e-06,0.635,88.001,-5.769,0.0972
+Mazhaye Mazhaye,Gopi Sundar;Karthik;Abhaya Hiranmayi;B.K. Harinarayanan,Malayalam,Romantic,Soul,0.623,0.457,0.778,0.000349,0.523,164.906,-8.923,0.0857
+Madhu Pole,Sid Sriram;Aishwarya Ravichandran;Justin Prabhakaran;Joe Paul,Malayalam,Romantic,Soul,0.546,0.304,0.853,5.37e-06,0.475,97.898,-9.577,0.0272
+Vaarthinkale,Gopi Sundar;Divya S Menon;B.K. Harinarayanan,Malayalam,Romantic,Soul,0.621,0.371,0.73,0.28,0.334,173.945,-10.851,0.0306
+Chilluraanthal,Gopi Sundar;Job Kurian,Malayalam,Romantic,Soul,0.522,0.418,0.524,0.00101,0.786,169.957,-10.262,0.0931
+Ee Shishirakaalam,Shaan Rahman;Vineeth Sreenivasan;Kavya Ajit;B.K. Harinarayanan,Malayalam,Romantic,Soul,0.365,0.61,0.703,6.4e-06,0.192,139.523,-6.669,0.0352
+Thiruvaavaniraavu,Shaan Rahman;Unni Menon;Sithara Krishnakumar;Meera Scharma;Manu Manjith,Malayalam,Happy,Pop,0.606,0.456,0.629,0.0,0.435,89.998,-8.943,0.033
+Njaano Raavoo,Haricharan;Divya S Menon,Malayalam,Romantic,Soul,0.551,0.366,0.933,0.000114,0.639,151.628,-11.139,0.0393
+Aazhikkullil,Karthik;Divya S Menon,Malayalam,Romantic,Soul,0.765,0.866,0.396,0.00163,0.727,134.994,-6.997,0.113
+Theera Katha,Ankit Menon;Preetha Madhu Menon;Ashwin Aryan;Vinayak Sasikumar,Malayalam,Sad,Blues,0.493,0.3,0.665,0.0114,0.192,172.129,-11.431,0.0325
+Aaromal,Nithya Mammen;Sooraj Santhosh;Shaan Rahman,Malayalam,Romantic,Soul,0.668,0.249,0.713,0.0,0.707,130.006,-10.512,0.0424
+Athmavin Akashathil,Shaan Rahman;Gowry Lekshmi,Malayalam,Calm,Acoustic,0.298,0.466,0.451,0.000434,0.117,100.714,-7.734,0.0327
+Rasathi,Shaan Rahman;Vineeth Sreenivasan;Liya Susan Verghese;B.K. Harinarayanan,Malayalam,Romantic,Soul,0.539,0.45,0.607,0.0004,0.42,114.933,-9.027,0.0284
+Pon Thaarame,Shaan Rahman;Vineeth Sreenivasan;Vinayak Sasikumar,Malayalam,Romantic,Soul,0.639,0.46,0.349,0.0134,0.393,130.039,-9.698,0.0288
+Ennilerinju,Shaan Rahman;Rzee;Sithara Krishnakumar,Malayalam,Sad,Blues,0.489,0.857,0.389,2.15e-06,0.513,110.25,-6.798,0.0718
+Raavu Mayave,Rinu Razak;Shaan Rahman,Malayalam,Calm,Acoustic,0.703,0.589,0.725,0.0148,0.505,128.04,-6.56,0.0263
+Mayaanadhi,Shahabaz Aman,Malayalam,Romantic,Soul,0.264,0.176,0.956,0.0501,0.0771,101.372,-16.969,0.0281
+Neeyilla Neram,Sooraj S. Kurup,Malayalam,Sad,Blues,0.598,0.461,0.735,0.103,0.311,125.982,-12.394,0.0326
+Thennal Nilavinte,Shaan Rahman;Vineeth Sreenivasan;Aparna Balamurali,Malayalam,Calm,Acoustic,0.243,0.465,0.537,3.4e-05,0.432,180.502,-8.996,0.0309
+Dooreyo,Vishak Nair;Suchith Suresan;Ashwin Gopakumar;Sachin Warrier,Malayalam,Romantic,Soul,0.604,0.675,0.341,0.000765,0.376,129.02,-6.99,0.0365
+Payye Veesum,Ashwin Gopakumar;Sneha Warrier,Malayalam,Romantic,Soul,0.695,0.545,0.527,0.0146,0.252,104.981,-8.757,0.0253
+Don't Fall,Akhil Unnikrishnan (KEL),Malayalam,Calm,Acoustic,0.579,0.0906,0.815,3.94e-05,0.205,100.726,-16.15,0.0334
+Silent Cat,K.ZIA,Malayalam,Calm,Acoustic,0.754,0.629,0.0139,0.00245,0.588,139.98,-9.678,0.255
+Duppattawaali,Justin Varghese;Sanjith Hegde;Anila Rajeev;Suhail Koya,Malayalam,Happy,Pop,0.748,0.553,0.411,0.0406,0.629,94.999,-7.766,0.0472
+Manuja,Sushin Shyam;Rex Vijayan,Malayalam,Energetic,Dance,0.643,0.68,0.0595,0.202,0.112,100.011,-6.679,0.0363
+Neeyanen Aakasham,Mathews Pulickan;Anne Amie;Jacquiline Mathew,Malayalam,Romantic,Soul,0.48,0.12,0.978,0.00113,0.489,66.031,-13.444,0.0291
+Thinkal Poovin,Justin Prabhakaran;Anne Amie;Manu Manjith;Raj Shekhar,Malayalam,Romantic,Soul,0.597,0.29,0.64,0.0,0.32,94.948,-9.488,0.0255
+Maayika Maname,Christo Xavier;Sooraj Santhosh;Vinayak Sasikumar,Malayalam,Romantic,Soul,0.756,0.555,0.326,0.00818,0.589,119.027,-11.133,0.0396
+Edan Poove,Kailas;Kapil Kapilan;Sanah Moidutty,Malayalam,Romantic,Soul,0.708,0.488,0.733,0.000937,0.338,94.966,-10.361,0.171
+Kisa Paathiyil,Sachin Balu,Malayalam,Romantic,Soul,0.554,0.287,0.889,0.000484,0.23,100.035,-14.212,0.0271
+Nilamanaltharikalil,K. S. Harisankar;Shreya Raghav,Malayalam,Romantic,Soul,0.708,0.487,0.381,0.031,0.534,80.538,-11.563,0.0513
+Chilathunaam,Madhushree,Malayalam,Romantic,Soul,0.657,0.513,0.332,5.31e-05,0.521,94.001,-13.16,0.039
+Aadam Paadam,APPU PATHU PAPPU;Joju George;Hesham Abdul Wahab,Malayalam,Calm,Acoustic,0.693,0.59,0.306,0.0,0.914,110.036,-10.03,0.032
+Karakaana,Amrit Ramnath;Vineeth Sreenivasan;Divya Vineeth,Malayalam,Romantic,Soul,0.685,0.569,0.572,0.00109,0.361,115.032,-9.353,0.0258
+Kathangal Kinavil,Haricharan,Malayalam,Romantic,Soul,0.678,0.371,0.694,1.68e-05,0.482,62.57,-7.894,0.0351
+En Nenjoram,K. S. Harisankar;Vinayak Sasikumar;P S Jayhari,Malayalam,Romantic,Soul,0.43,0.605,0.598,0.0,0.381,104.847,-6.125,0.0531
+Paadi Njan,Shahabaz Aman,Malayalam,Calm,Acoustic,0.773,0.4,0.613,0.00186,0.747,113.01,-11.452,0.0306
+Premakkathu Pattu,Govind Vasantha;Fathima Jahaan;Mu.Ri,Malayalam,Romantic,Soul,0.369,0.175,0.984,0.000281,0.269,169.476,-12.886,0.0392
+Aattuthottil,P S Jayhari;P. Jayachandran;Fahad Faasil,Malayalam,Calm,Acoustic,0.568,0.266,0.806,0.0,0.239,85.935,-12.171,0.0315
+Pavizha Mazha,P S Jayhari;K. S. Harisankar,Malayalam,Romantic,Soul,0.559,0.726,0.66,0.0,0.182,90.052,-4.379,0.0456
+Alaye,Benny Dayal;Vishnu Vijay,Malayalam,Energetic,Dance,0.668,0.638,0.00849,0.00791,0.804,120.008,-10.593,0.0516
+Ennile Punchiri,Sam C.S.;Kapil Kapilan;K. S. Chithra;Vinayak Sasikumar,Malayalam,Romantic,Soul,0.393,0.332,0.822,0.00145,0.254,112.611,-10.297,0.04
+Ee Ulakin,Shaan Rahman;Sreejish Subramanian,Malayalam,Energetic,Dance,0.497,0.83,0.592,0.0,0.444,140.987,-4.8,0.0504
+Ulakathin,Rahul Raj;Arun Alat;Joju Sebastian,Malayalam,Energetic,Dance,0.781,0.837,0.177,0.0123,0.719,105.004,-7.345,0.0519
+Ethetho Swapnamo,Vaisakh C Madhav;Siby Padiyara,Malayalam,Romantic,Soul,0.576,0.266,0.878,0.0,0.507,77.023,-10.205,0.0301
+Kotha Raja,Jakes Bejoy;Asal Kolaar;Dabzee;Roll Rida;Resmi Sateesh,Malayalam,Energetic,Dance,0.555,0.786,0.172,4.22e-05,0.373,130.078,-7.431,0.136
+Ethu Mazhayilum,Gopi Sundar;Sithara Krishnakumar;B.K. Harinarayanan,Malayalam,Romantic,Soul,0.68,0.293,0.959,7.6e-06,0.305,114.882,-10.08,0.0345
+Kannil Kannil,Gopi Sundar;Haricharan;Sayanora Philip;Rafeeq Ahammed,Malayalam,Romantic,Soul,0.817,0.556,0.43,0.00834,0.673,114.984,-9.58,0.0305
+Vaanam Thilathilakkanu,Dulquer Salmaan;Carolina;Mohammed Maqbool Mansoor,Malayalam,Happy,Pop,0.548,0.529,0.83,0.000152,0.568,142.556,-10.077,0.0926
+Kalariyadavum,Shreya Ghoshal;Vijay Yesudas,Malayalam,Energetic,Dance,0.617,0.379,0.83,5.34e-06,0.655,79.993,-13.529,0.0343
+Koyikkodu,Abhaya Hiranmayi,Malayalam,Happy,Pop,0.738,0.781,0.0601,0.000957,0.929,90.023,-7.811,0.0409
+Kasavu Njoriyumoru Pulari,Gopi Sundar;Gayathri Varma;D. Santhosh,Malayalam,Calm,Acoustic,0.497,0.381,0.971,0.121,0.589,86.47,-11.657,0.0427
+Kaatil Ila,Gopi Sundar;Vijay Yesudas;Rafeeq Ahammed,Malayalam,Calm,Acoustic,0.711,0.545,0.729,9.48e-05,0.658,94.998,-10.152,0.0774
+Unarukayaano,Gopi Sundar;Sayanora Philip;Santhosh Varma,Malayalam,Calm,Acoustic,0.709,0.401,0.871,0.0101,0.595,113.956,-11.524,0.0322
+Uyirin Naadhane,Ranjin Raj;Vijay Yesudas;Merin Gregory,Malayalam,Sad,Blues,0.735,0.467,0.476,3.92e-06,0.482,130.018,-10.273,0.0333
+Oduvile Theeyayi,Sushin Shyam;Neha S. Nair,Malayalam,Sad,Blues,0.785,0.389,0.696,0.528,0.622,120.031,-10.79,0.0394
+Lailakame,Haricharan;Rahul Raj;B.K. Harinarayanan,Malayalam,Romantic,Soul,0.496,0.522,0.258,1.67e-06,0.222,99.901,-7.028,0.0254
+Vaaniluyare,Najim Arshad;Shreya Ghoshal;Gopi Sundar,Malayalam,Calm,Acoustic,0.646,0.448,0.629,1.26e-05,0.626,80.501,-9.65,0.0416
+Pularaan Neram,Sooraj Santhosh,Malayalam,Calm,Acoustic,0.645,0.431,0.529,2.27e-05,0.525,169.786,-13.659,0.0732
+En Kanavil,Sankar Sharma;Arun Alat;Sony Mohan,Malayalam,Romantic,Soul,0.359,0.43,0.592,0.0611,0.0904,106.648,-11.193,0.035
+Vathikkalu Vellaripravu,M. Jayachandran;Arjun Krishna;Nithya Mammen;Zia Ul Haq;B.K. Harinarayanan,Malayalam,Romantic,Soul,0.478,0.269,0.687,0.0,0.384,182.045,-11.693,0.0353
+Puthiyoru Pathayil,Nazriya Nazim;Sushin Shyam,Malayalam,Calm,Acoustic,0.509,0.594,0.515,0.0172,0.299,169.807,-8.813,0.0853
+Kannil Pettole,Vishnu Vijay;Irfana;Mu.Ri,Malayalam,Happy,Pop,0.837,0.583,0.121,6.78e-06,0.672,109.991,-11.581,0.144
+Ole Melody,Haricharan;Benny Dayal;Salim Kumar;Vishnu Vijay;Mu.Ri,Malayalam,Happy,Pop,0.752,0.452,0.142,0.000184,0.842,99.74,-11.4,0.35
+Bhoolokame,Sibi Mathew Alex;Vipin Raveendran,Malayalam,Happy,Pop,0.727,0.856,0.064,0.000541,0.506,90.001,-5.384,0.061
+Vaanaville,M. Jayachandran;Karthik,Malayalam,Romantic,Soul,0.51,0.363,0.5,0.000321,0.201,81.774,-12.465,0.0391
+Vinnu Churanna,Neesa M P;Sumesh Parameshwar,Malayalam,Romantic,Soul,0.491,0.093,0.974,4.15e-05,0.457,135.637,-14.436,0.0365
+Irulu Neelum Raave,Sachin Balu;Sushin Shyam;Vinayak Sasikumar,Malayalam,Sad,Blues,0.291,0.458,0.894,0.362,0.238,136.469,-12.261,0.0318
+Kochiloru Kappaladuthe,Sushin Shyam;Munna,Malayalam,Happy,Pop,0.677,0.724,0.576,0.000606,0.477,95.039,-8.367,0.0592
+Munniloru Swargam,Sushin Shyam;Suchith Suresan,Malayalam,Romantic,Soul,0.622,0.836,0.224,0.00175,0.745,140.017,-6.326,0.0576
+Onnichalle,Afsal;Lonely Doggy;Joslee,Malayalam,Happy,Pop,0.797,0.783,0.108,0.0958,0.801,121.985,-6.48,0.0433
+Nee,Sushin Shyam;Nazriya Nazim,Malayalam,Romantic,Soul,0.7,0.672,0.532,0.0127,0.266,102.022,-8.917,0.0448
+Aaro Nenjil,Gowry Lekshmi,Malayalam,Romantic,Soul,0.549,0.457,0.863,0.0789,0.506,129.866,-9.953,0.0288
+Kaanumbol Ninne,Rex Vijayan;AshaJeevan;Mu.Ri,Malayalam,Romantic,Soul,0.299,0.458,0.846,2.1e-05,0.203,118.064,-9.097,0.0342
+Kuthanthram,Vedan;Sushin Shyam,Malayalam,Energetic,Dance,0.658,0.775,0.185,0.0,0.602,94.026,-5.087,0.231
+Vaanil Ninnum,Gopi Sundar;Pranavam Sasi;Vinayak Sasikumar,Malayalam,Calm,Acoustic,0.441,0.742,0.183,7.29e-06,0.0527,135.027,-7.701,0.0769
+Kutty Kudiye,Vishnu Vijay;Suhail Koya;Sanjith Hegde,Malayalam,Happy,Pop,0.814,0.571,0.354,5.84e-05,0.513,97.994,-8.251,0.109
+Armadham,Sushin Shyam;Pranavam Sasi;Vinayak Sasikumar,Malayalam,Energetic,Dance,0.711,0.788,0.154,0.000596,0.426,146.968,-6.404,0.223
+Makane,Parvatish Pradeep;Sooraj Santhosh;B.K. Harinarayanan,Malayalam,Sad,Blues,0.489,0.186,0.805,0.842,0.041,105.043,-16.425,0.0301
+Manne Nambi,Gopi Sundar;Dabzee;Vinayak Sasikumar,Malayalam,Calm,Acoustic,0.768,0.639,0.0841,0.00433,0.665,89.989,-5.549,0.036
+Vatteppam,Bibin Ashok;Dabzee,Malayalam,Happy,Pop,0.652,0.618,0.0111,0.255,0.71,140.087,-8.818,0.0428
+Angu Vaana Konilu,Dhibu Ninan Thomas;Vaikom Vijayalakshmi,Malayalam,Romantic,Soul,0.61,0.51,0.232,7.34e-05,0.431,119.993,-11.612,0.0382
+Killer On The Loose,Rex Vijayan;The Imbachi,Malayalam,Energetic,Dance,0.718,0.707,0.00355,0.852,0.128,109.006,-5.525,0.0444
+Priya Lokame,Christo Xavier;Sooraj Santhosh;Vinayak Sasikumar,Malayalam,Romantic,Soul,0.758,0.915,0.0161,0.0,0.532,128.017,-5.805,0.0419
+Dhurooha Manthahasame,Christo Xavier;Ahi Ajayan;Mu.Ri,Malayalam,Calm,Acoustic,0.452,0.702,0.00743,0.0029,0.215,177.81,-5.594,0.0339
+Paka,Justin Varghese;K. S. Chithra;Suhail Koya,Malayalam,Energetic,Dance,0.569,0.407,0.833,0.0779,0.221,119.782,-10.375,0.0336
+Nira Niraye,Rahul Raj;Dhanya Suresh Menon,Malayalam,Romantic,Soul,0.252,0.575,0.426,0.24,0.0828,152.829,-11.907,0.0506
+Everyday,Vishnu Vijay;Sanjith Hegde;Suhail Koya,Malayalam,Happy,Pop,0.693,0.771,0.0396,5.16e-06,0.726,134.999,-7.701,0.0325
+Kadha Thudarum (Timeless Bond),Jakes Bejoy;Hariharan;Gokul Gopakumar;B.K. Harinarayanan,Malayalam,Calm,Acoustic,0.514,0.353,0.655,7.43e-05,0.265,82.063,-13.103,0.027
+Hatja,Vishnu Vijay;K. S. Harisankar;Suhail Koya,Malayalam,Happy,Pop,0.86,0.769,0.159,0.0,0.889,120.038,-8.02,0.0741
+Kaavalaai Chekavar,Deepak Dev;Job Kurian;Murali Gopy,Malayalam,Energetic,Dance,0.653,0.419,0.828,0.0,0.471,94.998,-9.865,0.0317
+Kanmanipoove,Jakes Bejoy;M. G. Sreekumar;B.K. Harinarayanan,Malayalam,Romantic,Soul,0.697,0.486,0.633,3.4e-06,0.531,134.919,-9.765,0.0438
+Azrael,Deepak Dev;Usha Uthup;Murali Gopy,Malayalam,Energetic,Dance,0.417,0.783,0.00608,0.00168,0.169,83.953,-5.911,0.0463
+Panjara Punch,Vishnu Vijay;Anthony Daasan;Suhail Koya,Malayalam,Energetic,Dance,0.715,0.749,0.103,0.0,0.685,159.965,-7.97,0.226
+Venmathi,Justin Prabhakaran;Sid Sriram;Manu Manjith,Malayalam,Romantic,Soul,0.736,0.619,0.634,0.0002,0.681,110.029,-9.096,0.0458
+Minnalvala,Jakes Bejoy;Sid Sriram;Sithara Krishnakumar,Malayalam,Energetic,Dance,0.696,0.59,0.545,0.000823,0.849,126.92,-8.724,0.0356
+Kunjikkavil Meghame,Johnpaul George;Sooraj Santhosh;Vinayak Sasikumar,Malayalam,Romantic,Soul,0.527,0.399,0.453,0.00125,0.416,94.963,-8.352,0.0251
+Nin Koode Njan Illayo,Justin Prabhakaran;Gowtham Bharadwaj;Chinmayi,Malayalam,Sad,Blues,0.367,0.487,0.577,0.000572,0.284,94.894,-9.632,0.0312
+Kaathal Marangal Pookkane,Shaan Rahman;Sreejish Subramanian;Nanda J Devan,Malayalam,Romantic,Soul,0.548,0.452,0.642,0.0,0.543,76.995,-9.014,0.121
+Aadharanjali,Sushin Shyam;Madhuvanthi Narayan,Malayalam,Happy,Pop,0.702,0.635,0.268,0.00192,0.471,149.955,-8.017,0.104
+Parayuvaan,Sid Sriram;Neha S. Nair;Jakes Bejoy;Joe Paul,Malayalam,Romantic,Soul,0.565,0.565,0.639,0.00206,0.246,146.977,-8.64,0.0515
+Neela Nilave,Sam C.S.;Kapil Kapilan,Malayalam,Romantic,Soul,0.765,0.505,0.147,0.0,0.526,119.957,-6.698,0.0345
+Dwapara,Jaskaran Singh;Arjun Janya;V Nagendra Prasad,Kannada,Romantic,Soul,0.706,0.84,0.138,2.13e-06,0.625,90.013,-5.712,0.0368
+Baanali Badalago,Sonu Nigam;Siddu Kodipura,Kannada,Romantic,Soul,0.597,0.525,0.479,0.0,0.47,119.954,-6.663,0.0375
+Dhare Neenididaasare,Charanraj MR;Rakshit Shetty;K. S. Harisankar,Kannada,Sad,Blues,0.441,0.156,0.952,0.035,0.234,108.228,-12.95,0.0318
+Kanasalu,Shreya Ghoshal;Arjun Janya;Shashank,Kannada,Romantic,Soul,0.688,0.408,0.387,2.26e-06,0.258,119.987,-8.692,0.037
+Gamanisu,Sonu Nigam;Jayanth Kaikini,Kannada,Sad,Blues,0.422,0.41,0.733,1.85e-06,0.243,120.089,-6.746,0.0293
+Katheyondu Helide,B. Ajaneesh Loknath,Kannada,Romantic,Soul,0.505,0.651,0.726,0.0,0.447,169.984,-5.47,0.0747
+Ninna Nodalentho,Sonu Nigam;Shreya Ghoshal;Ram Narayan,Kannada,Romantic,Soul,0.655,0.732,0.28,0.0,0.674,80.978,-6.639,0.0655
+Gaaliye,Sonu Nigam;Shreya Ghoshal;V Nagendra Prasad,Kannada,Calm,Acoustic,0.701,0.775,0.453,0.00453,0.535,115.007,-5.301,0.0369
+Mathadu Nee,Armaan Malik;Shreya Ghoshal,Kannada,Romantic,Soul,0.644,0.613,0.526,4.82e-05,0.51,113.965,-6.541,0.0339
+Rangeride,Puneeth Rajkumar;C.R.Bobby,Kannada,Happy,Pop,0.817,0.646,0.512,6.94e-05,0.685,97.142,-5.495,0.0676
+Ille Ile Ello,Sonu Nigam;Shreya Ghoshal;Ghouse Peer,Kannada,Romantic,Soul,0.453,0.769,0.0924,1.92e-05,0.758,78.274,-7.388,0.0898
+Manasa Gange,Sonu Nigam;V Nagendra Prasad,Kannada,Romantic,Soul,0.636,0.711,0.678,2.99e-05,0.921,88.041,-11.466,0.0581
+Krishna Nee Begane Baaro,Shreya Ghoshal;Nagathihalli Chandrashekhar,Kannada,Calm,Acoustic,0.368,0.531,0.519,3.12e-06,0.479,94.019,-7.737,0.0341
+Soul Of Dia,Sanjith Hegde;Chinmayi,Kannada,Sad,Blues,0.559,0.645,0.223,4.18e-06,0.24,139.985,-5.929,0.033
+Ninadene Januma,Nakul Abhyankar;Raghavendra Kamath,Kannada,Romantic,Soul,0.268,0.358,0.65,0.0,0.288,136.707,-8.972,0.0316
+Ee Prema,Nakul Abhyankar;Ramya Bhat Abhyankar,Kannada,Romantic,Soul,0.509,0.628,0.182,4.16e-05,0.281,137.547,-7.31,0.0833
+Ide Swarga,Nakul Abhyankar;Sanjith Hegde;Raghavendra Kamath,Kannada,Romantic,Soul,0.382,0.551,0.0667,1.71e-06,0.216,176.06,-7.943,0.035
+Navile,S. P. Balasubrahmanyam;Hamsalekha,Kannada,Romantic,Soul,0.542,0.726,0.595,0.000867,0.266,91.585,-8.588,0.0661
+The Family Ballad,Harshika Devanath;B. Ajaneesh Loknath;Anup Bhandari,Kannada,Calm,Acoustic,0.47,0.294,0.945,0.12,0.0526,120.185,-14.64,0.0451
+Belakina Kavithe,Sanjith Hegde;Sangeetha Ravindranath,Kannada,Romantic,Soul,0.45,0.457,0.652,0.0,0.325,157.513,-8.909,0.0516
+Yaaro Kannalli,Rajesh Krishnan;Nanditha;K Kalyan,Kannada,Romantic,Soul,0.642,0.718,0.0307,0.0,0.812,125.047,-9.151,0.0356
+Singara Siriye,B. Ajaneesh Loknath;Vijay Prakash;Ananya Bhat;Nagraj Panar Valtur;Pramod Maravanthe,Kannada,Happy,Pop,0.641,0.668,0.462,6.3e-06,0.519,125.969,-8.933,0.0909
+Mellage,Madhuri Seshadri;Midhun Mukundan,Kannada,Calm,Acoustic,0.587,0.181,0.657,0.0,0.315,134.836,-14.214,0.0586
+Olave Olave,Charanraj MR;Suvarna Sharma;Srilakshmi Belmannu,Kannada,Romantic,Soul,0.365,0.311,0.698,4.4e-06,0.319,143.533,-12.047,0.036
+Usire,Charanraj MR;Dhananjay Ranjan;Sanjith Hegde,Kannada,Romantic,Soul,0.628,0.647,0.222,0.00163,0.134,144.981,-9.492,0.0411
+Kanmareya Kaade,Charanraj MR;Jayanth Kaikini;Shakthisree Gopalan;Narayan Sharma,Kannada,Sad,Blues,0.286,0.0949,0.935,0.00401,0.0652,74.638,-16.06,0.036
+Kaala Kaayiso Kade,Charanraj MR;Dhananjay Ranjan,Kannada,Sad,Blues,0.532,0.532,0.752,0.262,0.168,104.983,-11.876,0.0372
+Sapta Sagaradaache Ello - Side A Title Track,Charanraj MR;Dhananjay Ranjan;Kapil Kapilan,Kannada,Calm,Acoustic,0.541,0.571,0.208,0.0,0.319,89.96,-8.038,0.0325
+Kadalanu,Charanraj MR;Nagarjun Sharma;Srilakshmi Belmannu,Kannada,Romantic,Soul,0.541,0.183,0.912,0.0,0.387,124.02,-12.844,0.0349
+Preethisuve,Arjun Janya;Sonu Nigam;Prithwi Bhat,Kannada,Romantic,Soul,0.682,0.773,0.574,0.00311,0.672,124.97,-7.404,0.0433
+Oh Anahita,Chandrajith Belliappa;Gagan Baderiya;Kapil Kapilan,Kannada,Romantic,Soul,0.567,0.562,0.273,0.0,0.338,104.986,-7.578,0.0398
+Bonding Song,Nobin Paul;Pancham Jeeva,Kannada,Happy,Pop,0.738,0.523,0.277,0.0,0.607,99.997,-7.386,0.0435
+Taare Nihaare,Gagan Baderiya;Nagarjun Sharma;Armaan Malik,Kannada,Romantic,Soul,0.488,0.46,0.76,0.000108,0.149,100.049,-7.31,0.0323
+Radhe,Gagan Baderiya;Chandrajith Belliappa;Srilakshmi Belmannu,Kannada,Romantic,Soul,0.515,0.44,0.709,7.1e-06,0.35,154.961,-9.164,0.0338
+Sadaa Neene,Gagan Baderiya;Nagarjun Sharma;Arun Kamath,Kannada,Romantic,Soul,0.556,0.747,0.0364,0.0,0.187,130.014,-6.898,0.0419
+Naa Ninage Kaavalugaara,Charanraj MR;Ankita Kundu;Sanjith Hegde;Chethan Kumar,Kannada,Romantic,Soul,0.578,0.409,0.895,2.05e-05,0.313,134.924,-9.038,0.0375
+Mayavi,Sonu Nigam;Sanjith Hegde;Nagarjun Sharma,Kannada,Energetic,Dance,0.68,0.529,0.875,0.00158,0.546,95.893,-9.499,0.114
+Nenapina Hudugiye,B. Ajaneesh Loknath;Yogaraj Bhat;Vijay Prakash,Kannada,Romantic,Soul,0.565,0.474,0.673,7.03e-06,0.422,139.285,-7.743,0.0411
+Scooter Song,Sumedh K;Pruthvi;Siddhartha Belmannu,Kannada,Happy,Pop,0.72,0.432,0.441,0.00123,0.66,139.997,-11.215,0.0927
+Kesariya Rangu,Pritam;Sanjith Hegde;Sid Sriram,Kannada,Romantic,Soul,0.555,0.596,0.665,1.05e-05,0.352,94.2,-7.278,0.0298
+Jiya Teri Jiya Meri,Jayant Kaikini;Karthik;Arjun Janya,Kannada,Romantic,Soul,0.635,0.53,0.454,0.0,0.435,99.996,-8.56,0.0733
+Alemaariye - The Soul Of Rathnakara,Sanjith Hegde;B. Ajaneesh Loknath;Rohit Padaki,Kannada,Calm,Acoustic,0.439,0.463,0.117,0.0,0.426,75.009,-8.451,0.0379
+Sanchariyagu Nee,Nakul Abhyankar;Vijay Prakash;Rakshita Suresh;Raghavendra Kamath,Kannada,Romantic,Soul,0.596,0.403,0.741,0.0,0.267,124.863,-8.85,0.0339
+O Nidhima,Nakul Abhyankar;Rakshita Suresh;Raghavendra Kamath,Kannada,Romantic,Soul,0.612,0.508,0.547,0.0,0.308,126.003,-8.531,0.0314
+Chaltha Chaltha,Sonu Nigam;Hamsalekha,Kannada,Happy,Pop,0.627,0.642,0.293,0.0,0.56,102.985,-5.703,0.0285
+Onde Ondu Sala,B. Ajaneesh Loknath;Kapil Kapilan;Chinmayi;Pramod Maravanthe,Kannada,Romantic,Soul,0.619,0.846,0.507,0.00436,0.518,133.793,-4.711,0.0564
+Ayyo Sivane,Arjun Janya;Jaskaran Singh;Prithwi Bhat;Anil Kumar,Kannada,Energetic,Dance,0.539,0.846,0.635,0.0,0.434,144.843,-5.023,0.0462
+Kannale,Sonu Nigam;Shreya Ghoshal;V Nagendra Prasad,Kannada,Romantic,Soul,0.499,0.433,0.672,0.0,0.53,100.469,-8.441,0.0327
+Masth Malaika,B. Ajaneesh Loknath;Nakash Aziz;Sanvi Sudeep;Anup Bhandari,Kannada,Happy,Pop,0.771,0.876,0.0405,0.000427,0.471,140.044,-3.473,0.0845
+Benki Song,Kapil Kapilan;Airaa Udupi;Poornachandra Tejaswi SV;Chi. Udayashankar,Kannada,Energetic,Dance,0.818,0.825,0.196,1.86e-05,0.929,140.025,-4.832,0.036
+Bangari Yare Nee Bul Bul,Nadeera Banu;Shri Hari;V Nagendra Prasad,Kannada,Happy,Pop,0.71,0.869,0.111,0.0444,0.513,127.02,-8.186,0.0351
+Bangle Bangari,Anthony Daasan;Charanraj MR;Nagarjun Sharma,Kannada,Happy,Pop,0.646,0.747,0.425,0.0,0.843,173.978,-5.893,0.109
+Brahmakalasha,B. Ajaneesh Loknath;Shasiraj Kavoor;Abby V,Kannada,Energetic,Dance,0.489,0.941,0.323,2.25e-06,0.543,160.027,-5.372,0.329
+Danks Anthem,Sumedh K;Raj B. Shetty;Anurag Kulkarni,Kannada,Energetic,Dance,0.646,0.858,0.00224,0.02,0.452,170.021,-5.041,0.153
+Psycho Saithan,B. Ajaneesh Loknath;Vijay Prakash;Aniruddha Sastry;Anup Bhandari,Kannada,Energetic,Dance,0.776,0.913,0.569,0.00368,0.466,141.96,-5.475,0.308
+Naane Neenanthe,Arjun Janya;Shashank;Sid Sriram;Lahari Mahesh,Kannada,Romantic,Soul,0.705,0.667,0.397,0.0,0.754,134.907,-6.231,0.0305
+Idre Nemdiyaag Irbek,B. Ajaneesh Loknath;Deepak Blue;Aniruddha Sastry,Kannada,Energetic,Dance,0.873,0.903,0.419,0.000163,0.836,135.028,-6.514,0.287
+Parichayavade,B. Ajaneesh Loknath;Pramod Maravante;Ritesh G Rao,Kannada,Romantic,Soul,0.538,0.597,0.307,0.0,0.171,154.871,-8.448,0.0393
+Yeno Onthara Chanda,B.Ajaneesh Loknath;Abby V;Harshika Devanath;Pramod Maravanthe,Kannada,Romantic,Soul,0.668,0.71,0.088,1.68e-06,0.629,118.878,-6.816,0.0894
+Alohomora - The True Emperor,B. Ajaneesh Loknath;Aniruddha Sastry,Kannada,Energetic,Dance,0.646,0.985,0.0306,0.00848,0.747,93.022,-2.447,0.0765
+Bombe Bombe,V. Harikrishna;Yogaraj Bhat;Sonu Nigam,Kannada,Romantic,Soul,0.66,0.552,0.653,0.0,0.664,149.99,-9.072,0.0398
+Hostel Hudugaru Protest Song,B. Ajaneesh Loknath,Kannada,Energetic,Dance,0.723,0.697,0.657,2.19e-05,0.798,108.839,-9.325,0.162
+Pushpavati,V. Harikrishna;Aishwarya Rangarajan;Yogaraj Bhat,Kannada,Happy,Pop,0.876,0.834,0.556,0.00024,0.736,110.278,-7.037,0.143
+Naanaadada Maathellava,Arjun Janya;Jayant Kaikini;Sonu Nigam,Kannada,Romantic,Soul,0.59,0.534,0.488,2.73e-06,0.354,129.867,-7.884,0.0355
+Kannu Hodiyaka,Shreya Ghoshal,Kannada,Romantic,Soul,0.801,0.778,0.345,0.0,0.862,97.007,-4.686,0.0473
+Belakina Kavithe,Sanjith Hegde;Sangeetha Ravindranath;B. Ajaneesh Loknath;Dr V Nagendra Prasad,Kannada,Romantic,Soul,0.397,0.473,0.662,0.0,0.395,157.443,-8.582,0.0563
+Baava - Theme Song,Sandeep Thulasidas;Raj B. Shetty,Kannada,Energetic,Dance,0.677,0.701,0.4,6.4e-05,0.97,134.701,-6.074,0.123
+Viral Vayyari,Devi Sri Prasad;Deepak Blue;Haripriya;Pavan Bhat,Kannada,Happy,Pop,0.861,0.642,0.121,0.00899,0.371,82.521,-7.862,0.207
+Karma Song,B. Ajaneesh Loknath;Trilok Trivikrama;Venkatesh D. C.,Kannada,Energetic,Dance,0.42,0.554,0.374,1.88e-06,0.537,149.95,-8.184,0.0643
+Gangi Gangi,Arjun Janya;Balu Belagundi;Indu Nagaraj,Kannada,Energetic,Dance,0.832,0.972,0.219,2.64e-06,0.638,132.024,-4.722,0.176
+Love You Kane Love You Too Kano,Charan Raj;Vaish;Kaviraj,Kannada,Romantic,Soul,0.673,0.517,0.539,0.00143,0.367,145.345,-8.068,0.05
+Settagalla,Mika Singh;Arjun Janya,Kannada,Happy,Pop,0.691,0.948,0.0376,0.00187,0.745,127.989,-2.871,0.0371
+Maximum Mass,B. Ajaneesh Loknath;Chethan Gandharva;MC Bijju;Anup Bhandari,Kannada,Energetic,Dance,0.57,0.952,0.0766,1.77e-05,0.495,163.956,-6.326,0.102
+Don't Worry Baby Chinnamma,Gana Muthu;Nagarjun Sharma,Kannada,Happy,Pop,0.708,0.76,0.675,4.22e-05,0.929,139.94,-7.91,0.292
+BRAT Theory,Rahul Dit-O;Arjun Janya,Kannada,Energetic,Dance,0.741,0.81,0.0151,0.000305,0.526,99.008,-5.009,0.0944
+Hot'tu Mamma,B. Ajaneesh Loknath;Nakash Aziz;Aishwarya Rangarajan;Anup Bhandari,Kannada,Happy,Pop,0.775,0.948,0.388,4.17e-05,0.482,135.053,-4.849,0.301
+Jeeva Neene,Mani Sharma;Sonu Nigam;Shruthika Samudhrala,Kannada,Romantic,Soul,0.588,0.631,0.87,3.41e-05,0.449,79.479,-6.495,0.0752
+Bad Boys,Rahul Dit-O;MC Bijju;Nagarjun Sharma,Kannada,Energetic,Dance,0.84,0.785,0.458,0.0,0.718,160.195,-6.682,0.461
+Feel The Power - Kannada,Thaman S;Santhosh Ananddram;Shashank Sheshagiri,Kannada,Energetic,Dance,0.7,0.935,0.037,0.00268,0.692,104.999,-5.94,0.0527
+Yava Janumada Gelathi,Hemanth Kumar;Rakshita Suresh;V. Harikrishna,Kannada,Romantic,Soul,0.673,0.684,0.621,2.22e-06,0.509,80.925,-8.192,0.0604
+BOYS SARIGILLA,B. Ajaneesh Loknath,Kannada,Energetic,Dance,0.738,0.967,0.527,3.95e-05,0.831,148.032,-3.056,0.149
+Ra Ra Rakkamma,Nakash Aziz;Sunidhi Chauhan;B. Ajaneesh Loknath;Anup Bhandari,Kannada,Energetic,Dance,0.839,0.972,0.431,0.0002,0.365,130.012,-5.72,0.102
+Pasandaagavne -,Mangli;V. Harikrishna,Kannada,Romantic,Soul,0.897,0.621,0.309,7.44e-06,0.882,116.992,-7.459,0.077
+Horaata,Charanraj MR;MC Bijju;Kiran Kaverappa;Keerthan Holla,Kannada,Energetic,Dance,0.704,0.697,0.583,0.0243,0.64,102.007,-8.229,0.0505
+Dorassani,Vijay Prakash,Kannada,Romantic,Soul,0.447,0.635,0.138,6.43e-05,0.597,169.615,-7.107,0.133
+Neenire Saniha,Shreya Ghoshal,Kannada,Romantic,Soul,0.467,0.631,0.677,0.0,0.585,179.471,-6.256,0.13
+Marali Manasaagide,Sanjith Hegde;C.R.Bobby,Kannada,Romantic,Soul,0.466,0.73,0.114,0.0,0.411,72.139,-5.13,0.0753
+Guruvara,Puneeth Rajkumar,Kannada,Happy,Pop,0.726,0.548,0.616,0.0124,0.629,130.99,-9.562,0.0339
+Hoovina Baanadanthe,Shreya Ghoshal,Kannada,Romantic,Soul,0.435,0.649,0.0788,0.0,0.516,99.672,-6.943,0.0412
+Arare Shuruvayitu Hege,Vijay Prakash,Kannada,Romantic,Soul,0.6,0.665,0.46,0.0,0.398,91.901,-5.91,0.0435
+Neenu Irade,Arjun Janya;Anuradha Bhat;Armaan Malik;Kaviraj,Kannada,Sad,Blues,0.492,0.71,0.319,0.0,0.352,81.235,-7.211,0.0521
+Katheyondu Helide (Farewell),B. Ajaneesh Loknath,Kannada,Romantic,Soul,0.505,0.651,0.726,0.0,0.447,169.984,-5.47,0.0747
+Kushiyagide,Abhimann Roy;Kunal Ganjawala;R Chandru,Kannada,Happy,Pop,0.829,0.554,0.319,0.000301,0.79,100.015,-6.905,0.0352
+Anisuthidhe,Sanjith Hegde;Shreya Ghoshal,Kannada,Romantic,Soul,0.488,0.399,0.391,3.24e-06,0.215,129.703,-8.309,0.0328
+Roopasi,Sonu Nigam,Kannada,Romantic,Soul,0.628,0.533,0.838,0.00133,0.377,111.005,-8.372,0.0299
+Marate Hodenu,Pradeep Kumar;Shweta Devanahalli,Kannada,Sad,Blues,0.413,0.313,0.787,0.0,0.551,146.993,-8.519,0.0346
+Ninna Snehadinda,Shreya Ghoshal,Kannada,Romantic,Soul,0.691,0.438,0.896,2.21e-05,0.459,114.669,-6.531,0.0348
+Kere Yeri,Sonu Nigam,Kannada,Happy,Pop,0.766,0.486,0.412,2.74e-05,0.723,96.001,-8.145,0.031
+Patra Bareyala,Guru Kiran;Karthik;Kaviraj;Shweta,Kannada,Romantic,Soul,0.599,0.716,0.16,1.27e-06,0.593,156.877,-7.919,0.0588
+Ee Touchali,Lakshmi,Kannada,Happy,Pop,0.772,0.678,0.155,0.0142,0.767,91.009,-8.832,0.0663
+Hunna Hunna,Jithin Raj;Shashaa Tirupati;Mc Rude,Kannada,Happy,Pop,0.55,0.724,0.0558,0.0,0.742,170.03,-8.181,0.16
+Tere Vaaste,Varun Jain;Sachin-Jigar;Shadab Faridi;Altamash Faridi;Amitabh Bhattacharya,Hindi,Romantic,Soul,0.762,0.717,0.315,1.87e-05,0.958,109.996,-8.316,0.0372
+Hawayein,Pritam;Arijit Singh,Hindi,Romantic,Soul,0.606,0.601,0.796,0.000511,0.453,125.961,-5.576,0.0283
+Kya Mujhe Pyar Hai,Pritam;KK,Hindi,Romantic,Soul,0.644,0.818,0.431,2.62e-05,0.789,118.477,-5.924,0.0549
+Dil Mein Ho Tum,Armaan Malik,Hindi,Romantic,Soul,0.608,0.653,0.507,0.000243,0.423,86.933,-7.573,0.0427
+Bolna,Tanishk Bagchi;Arijit Singh;Asees Kaur,Hindi,Romantic,Soul,0.488,0.403,0.598,4.28e-06,0.497,131.489,-7.005,0.0272
+Ya Rabba,Kailash Kher,Hindi,Sad,Blues,0.648,0.414,0.26,1.72e-05,0.583,143.971,-10.933,0.0314
+Mere Nishaan,Kailash Kher;Meet Bros Anjjan,Hindi,Energetic,Dance,0.586,0.524,0.74,2.98e-06,0.529,98.077,-8.576,0.0436
+Malang,Ved Sharma;Kunaal Vermaa,Hindi,Energetic,Dance,0.384,0.728,0.329,1.85e-05,0.311,156.396,-6.503,0.0623
+Kaun Tujhe,Palak Muchhal;Amaal Mallik;Manoj Muntashir,Hindi,Romantic,Soul,0.531,0.431,0.868,2.47e-05,0.19,107.99,-8.937,0.037
+Brown Rang,Yo Yo Honey Singh,Hindi,Energetic,Dance,0.804,0.902,0.265,0.000413,0.72,155.98,-3.067,0.0846
+Angreji Beat,Yo Yo Honey Singh;Gippy Grewal,Hindi,Energetic,Dance,0.851,0.998,0.204,0.00102,0.255,119.961,-1.558,0.301
+Paniyon Sa,Tulsi Kumar;Atif Aslam;Rochak Kohli;Kumaar,Hindi,Romantic,Soul,0.523,0.768,0.447,0.000226,0.669,75.03,-4.953,0.0566
+Enna Sona,A.R. Rahman;Arijit Singh,Hindi,Romantic,Soul,0.717,0.415,0.637,1.43e-06,0.379,100.021,-9.875,0.0302
+Humnava Mere,Jubin Nautiyal;Rocky - Shiv;Manoj Muntashir;Rocky Khanna,Hindi,Sad,Blues,0.401,0.553,0.47,2.96e-06,0.364,79.144,-8.263,0.0337
+Kaabil Hoon,Jubin Nautiyal;Palak Muchhal;Rajesh Roshan;Nasir Faraaz,Hindi,Romantic,Soul,0.662,0.873,0.043,1.71e-06,0.532,89.972,-3.927,0.0489
+Hardum Humdum,Pritam;Arijit Singh,Hindi,Romantic,Soul,0.59,0.821,0.346,8.38e-06,0.784,116.942,-4.933,0.0444
+Hua Hain Aaj Pehli Baar,Amaal Mallik;Manoj Yadav;Armaan Malik;Palak Muchhal,Hindi,Romantic,Soul,0.495,0.729,0.6,4.13e-05,0.683,155.892,-6.453,0.103
+Yeh Dooriyan,Pritam;Mohit Chauhan,Hindi,Sad,Blues,0.615,0.566,0.696,0.053,0.309,109.986,-7.841,0.0304
+Mehrama,Pritam;Darshan Raval;Antara Mitra,Hindi,Sad,Blues,0.56,0.631,0.861,0.0133,0.376,107.987,-9.032,0.0334
+"Ae Zindagi Gale Laga Le - Take, 1",Ilaiyaraaja;Amit Trivedi;Arijit Singh,Hindi,Energetic,Dance,0.494,0.712,0.195,0.00028,0.386,156.059,-6.605,0.0346
+Saware,Pritam;Arijit Singh,Hindi,Romantic,Soul,0.499,0.683,0.702,0.00163,0.297,134.958,-6.373,0.0333
+Nazar Na Lag Jaaye,Ash King;Sachin-Jigar,Hindi,Romantic,Soul,0.527,0.622,0.7,2.82e-06,0.672,173.709,-8.172,0.0842
+Pehla Pyaar,Armaan Malik;Vishal Mishra;Irshad Kamil,Hindi,Romantic,Soul,0.607,0.713,0.56,4.98e-05,0.611,124.868,-5.105,0.03
+Jab Tak,Armaan Malik;Amaal Mallik;Manoj Muntashir,Hindi,Romantic,Soul,0.299,0.447,0.858,0.000314,0.321,121.723,-7.862,0.0383
+Besabriyaan,Armaan Malik;Amaal Mallik;Manoj Muntashir,Hindi,Energetic,Dance,0.338,0.459,0.533,1.33e-05,0.32,81.203,-8.827,0.027
+Kuch Din,Jubin Nautiyal;Rajesh Roshan;Manoj Muntashir,Hindi,Sad,Blues,0.606,0.605,0.17,0.000144,0.281,105.986,-5.661,0.0233
+Dekh Lena,Arijit Singh;Tulsi Kumar;Ankit Tiwari;Manoj Muntashir,Hindi,Romantic,Soul,0.566,0.597,0.809,0.0117,0.654,151.872,-7.889,0.0407
+Roke Na Ruke Naina,Arijit Singh,Hindi,Sad,Blues,0.501,0.382,0.722,1.15e-05,0.264,80.657,-9.31,0.0283
+Tum Hi Aana,Payal Dev;Jubin Nautiyal;Kunaal Vermaa,Hindi,Sad,Blues,0.473,0.401,0.629,1.17e-05,0.345,90.076,-7.018,0.0241
+Galliyan,Ankit Tiwari,Hindi,Romantic,Soul,0.552,0.75,0.445,7.37e-05,0.4,89.999,-5.215,0.039
+Tu Hi Hai,Amit Trivedi;Arijit Singh;Kausar Munir,Hindi,Romantic,Soul,0.707,0.501,0.387,1.81e-06,0.542,93.978,-7.389,0.0372
+Kabhii Tumhhe,Javed-Mohsin;Darshan Raval;Rashmi Virag,Hindi,Romantic,Soul,0.573,0.338,0.864,4.41e-06,0.451,96.981,-7.478,0.027
+Mere Yaaraa,Arijit Singh;Neeti Mohan;Rashmi Virag,Hindi,Romantic,Soul,0.324,0.539,0.713,3.15e-05,0.486,120.526,-8.076,0.038
+Tu Mera Hogaya Hai,Pritam;Jubin Nautiyal,Hindi,Romantic,Soul,0.598,0.814,0.453,2.71e-06,0.613,92.955,-6.698,0.0667
+Kiston,Sachin-Jigar;Jubin Nautiyal,Hindi,Romantic,Soul,0.521,0.309,0.68,1.31e-05,0.312,150.07,-8.524,0.0341
+Kalle Kalle,Priya Saraiya;Sachin-Jigar,Hindi,Sad,Blues,0.707,0.417,0.73,2.07e-05,0.57,115.939,-9.269,0.0438
+Meri Zindagi Hai Tu,Rochak Kohli;Jubin Nautiyal;Neeti Mohan;Manoj Muntashir,Hindi,Romantic,Soul,0.649,0.86,0.38,0.000547,0.585,96.025,-4.07,0.0359
+Mere Rashke Qamar,Nusrat Fateh Ali Khan;Rahat Fateh Ali Khan;Tanishk Bagchi;A1 Melody Master-Fana;Manoj Muntashir,Hindi,Romantic,Soul,0.718,0.83,0.404,2.5e-05,0.771,105.012,-5.488,0.0505
+Soch Liya,Mithoon;Arijit Singh;Manoj Muntashir,Hindi,Sad,Blues,0.597,0.52,0.484,1.05e-06,0.192,119.923,-7.624,0.036
+Channa Mereya,Pritam;Arijit Singh,Hindi,Sad,Blues,0.476,0.788,0.237,2.49e-05,0.746,90.066,-4.821,0.0446
+Kasoor - Acoustic,Prateek Kuhad,Hindi,Sad,Blues,0.62,0.111,0.896,0.00135,0.477,127.96,-14.142,0.0355
+Pehli Dafa,Atif Aslam;Shiraz Uppal;Shakeel Sohail,Hindi,Romantic,Soul,0.679,0.537,0.844,3.34e-06,0.481,111.979,-7.843,0.0322
+Shukriya,Jeet Gannguli;Jubin Nautiyal,Hindi,Sad,Blues,0.341,0.321,0.351,1.48e-05,0.158,139.118,-11.77,0.0385
+Dil Diyan Gallan,Vishal-Shekhar;Atif Aslam;Irshad Kamil,Hindi,Romantic,Soul,0.716,0.64,0.565,0.00139,0.485,105.012,-8.726,0.025
+Kho Gaye,Taaruk Raina;Mismatched - Cast,Hindi,Calm,Acoustic,0.478,0.374,0.628,0.000736,0.218,76.163,-11.627,0.0361
+Akhiyaan,Mitraz,Hindi,Romantic,Soul,0.724,0.618,0.0533,0.704,0.0683,100.021,-9.007,0.0534
+Lo Maan Liya,Arijit Singh,Hindi,Sad,Blues,0.568,0.55,0.728,3.62e-05,0.436,110.079,-6.172,0.0262
+Sanu Ek Pal Chain,Rahat Fateh Ali Khan;Tanishk Bagchi;Nusrat Fateh Ali Khan;Manoj Muntashir,Hindi,Romantic,Soul,0.71,0.813,0.545,1.68e-05,0.847,139.998,-6.099,0.0381
+Raaton,Aditya Rikhari,Hindi,Calm,Acoustic,0.537,0.374,0.779,0.00198,0.102,149.806,-9.385,0.047
+Tumhe Kitna Pyaar Karte,Mithoon;Arijit Singh;Manoj Muntashir,Hindi,Romantic,Soul,0.602,0.374,0.924,7.53e-06,0.388,101.855,-9.849,0.0328
+Tere Hawaale,Pritam;Arijit Singh;Shilpa Rao,Hindi,Romantic,Soul,0.589,0.522,0.642,2.74e-05,0.31,109.094,-10.649,0.0391
+Naina Da Kya Kasoor,Amit Trivedi,Hindi,Happy,Pop,0.712,0.659,0.159,0.0129,0.545,63.048,-6.348,0.0538
+Sajni,Ram Sampath;Arijit Singh;Prashant Pandey,Hindi,Sad,Blues,0.428,0.413,0.827,9.35e-06,0.355,79.646,-7.783,0.0281
+Phir Bhi Tumko Chaahunga,Mithoon;Manoj Muntashir;Arijit Singh;Shashaa Tirupati,Hindi,Sad,Blues,0.528,0.524,0.877,1.4e-05,0.269,99.636,-8.107,0.0337
+Khairiyat Bonus Track,Pritam;Arijit Singh,Hindi,Sad,Blues,0.605,0.655,0.484,1.13e-06,0.597,124.974,-5.625,0.0364
+Tera Yaar Hoon Main,Arijit Singh,Hindi,Happy,Pop,0.566,0.541,0.341,4.45e-06,0.31,83.939,-5.525,0.0306
+Yeh Fitoor Mera,Amit Trivedi;Arijit Singh,Hindi,Romantic,Soul,0.45,0.42,0.386,0.000106,0.201,163.749,-8.92,0.0272
+Tenu Sang Rakhna,Achint;Arijit Singh;Anumita Nadesan;Varun Grover,Hindi,Sad,Blues,0.604,0.354,0.845,0.000148,0.277,110.036,-6.716,0.0249
+Jaane De,Atif Aslam;Raj Shekhar;Vishal Mishra,Hindi,Sad,Blues,0.686,0.462,0.729,3.32e-06,0.385,106.024,-6.202,0.0269
+Tay Hai,Ankit Tiwari;Manoj Muntashir,Hindi,Energetic,Dance,0.393,0.293,0.898,1.45e-05,0.153,127.302,-12.256,0.0406
+Jaiye Sajana,Shashwat Sachdev;Jasmine Sandlas;Satinder Sartaaj,Hindi,Romantic,Soul,0.771,0.558,0.286,9.34e-06,0.235,79.994,-12.022,0.128
+Tum Ho Toh,Vishal Mishra;Hansika Pareek;Raj Shekhar,Hindi,Romantic,Soul,0.429,0.576,0.601,3.85e-06,0.341,116.971,-10.141,0.0472
+Apna Bana Le,Sachin-Jigar;Arijit Singh;Amitabh Bhattacharya,Hindi,Romantic,Soul,0.586,0.562,0.803,5.52e-06,0.436,93.982,-7.399,0.0267
+Darkhaast,Mithoon;Arijit Singh;Sunidhi Chauhan;Sayeed Quadri,Hindi,Romantic,Soul,0.523,0.557,0.813,0.000581,0.196,111.766,-7.799,0.0293
+Tujhko,Pritam;Arijit Singh;Sunidhi Chauhan;Amitabh Bhattacharya,Hindi,Romantic,Soul,0.435,0.544,0.448,7.06e-06,0.333,150.043,-6.887,0.0306
+Majboor,Sheheryar Rehan;Zoha Waseem,Hindi,Sad,Blues,0.787,0.488,0.716,9.13e-06,0.368,89.999,-8.537,0.308
+Ishq,Faheem Abdullah;Rauhan Malik;Amir Ameer,Hindi,Romantic,Soul,0.383,0.547,0.423,0.0466,0.236,95.068,-8.862,0.0275
+Thodi Der,Farhan Saeed;Shreya Ghoshal;Kumaar,Hindi,Romantic,Soul,0.517,0.456,0.898,2.25e-05,0.43,89.98,-6.544,0.0294
+Barbaad,The Rish;Jubin Nautiyal,Hindi,Sad,Blues,0.466,0.51,0.379,4.47e-06,0.284,93.988,-7.863,0.0319
+Deewaana Deewaana,A.R. Rahman;Irshad Kamil,Hindi,Romantic,Soul,0.665,0.852,0.152,0.000413,0.745,136.012,-5.494,0.0416
+Saiyaara,Tanishk Bagchi;Faheem Abdullah;Arslan Nizami;Irshad Kamil,Hindi,Romantic,Soul,0.193,0.631,0.495,5.8e-06,0.253,77.825,-7.172,0.0404
+Chand Mera Dil - Title Track,Sachin-Jigar;Faheem Abdullah;Amitabh Bhattacharya,Hindi,Romantic,Soul,0.454,0.522,0.388,3.49e-06,0.319,154.121,-7.769,0.0327
+Shararat,Shashwat Sachdev;Madhubanti Bagchi;Jasmine Sandlas,Hindi,Happy,Pop,0.731,0.827,0.0142,3.25e-05,0.332,130.955,-5.507,0.0704
+Agar Tum Saath Ho,Alka Yagnik;Arijit Singh,Hindi,Sad,Blues,0.562,0.519,0.557,0.000268,0.415,122.925,-8.744,0.0326
+Raanjhan,Sachet-Parampara;Parampara Tandon;Kausar Munir,Hindi,Sad,Blues,0.444,0.49,0.809,2.96e-05,0.2,92.107,-7.328,0.0295
+Mast Magan,Arijit Singh;Chinmayi,Hindi,Romantic,Soul,0.659,0.774,0.606,0.000333,0.883,82.995,-7.014,0.0372
+Jaan Se Guzarte Hain,Shashwat Sachdev;Khan Saab,Hindi,Sad,Blues,0.676,0.901,0.0744,0.344,0.547,107.997,-7.758,0.0491
+Teri Meri Kahaani,Palak Muchhal;Manoj Yadav;Arijit Singh,Hindi,Romantic,Soul,0.602,0.801,0.16,1.3e-06,0.347,109.986,-6.537,0.0374
+Naal Nachna,Shashwat Sachdev;Afsana Khan;Irshad Kamil;Reble,Hindi,Energetic,Dance,0.79,0.715,0.106,0.12,0.833,140.018,-7.881,0.0765
+Aaj Se Teri,Amit Trivedi;Arijit Singh,Hindi,Romantic,Soul,0.704,0.567,0.589,1.01e-06,0.863,79.981,-5.703,0.0343
+Kyun Mazaa Aa Raha Hai,Vishal Mishra,Hindi,Happy,Pop,0.513,0.543,0.675,3.52e-06,0.437,107.688,-5.296,0.0305
+Lutt Le Gaya,Shashwat Sachdev;Simran Choudhary,Hindi,Energetic,Dance,0.728,0.767,0.000482,0.46,0.119,122.025,-7.095,0.0384
+Toota Jo Kabhi Tara,Sumedha Karmahe;Atif Aslam,Hindi,Romantic,Soul,0.46,0.674,0.422,3.02e-05,0.22,139.971,-6.285,0.0356
+Vaaroon,Anand Bhaskar;Romy;Ginny Diwan,Hindi,Sad,Blues,0.555,0.526,0.38,4.87e-05,0.34,144.939,-9.507,0.0299
+Sajde,Faheem Abdullah;Huzaif Nazar,Hindi,Romantic,Soul,0.486,0.445,0.0477,0.000109,0.229,144.025,-10.623,0.0306
+Mashooqa,Pritam;Mahmood;Raghav Chaitanya;Amitabh Bhattacharya;Ruaa Kayy,Hindi,Energetic,Dance,0.64,0.95,0.0476,1.85e-06,0.816,141.905,-4.282,0.0592
+Sun Saathiya,Divya Kumar;Priya Saraiya,Hindi,Romantic,Soul,0.469,0.667,0.618,0.000141,0.266,143.978,-7.795,0.0369
+Aawaara Angaara,A.R. Rahman;Faheem Abdullah;Irshad Kamil,Hindi,Energetic,Dance,0.391,0.443,0.781,1.54e-05,0.35,76.536,-9.723,0.0788
+Uyi Amma,Amit Trivedi;Madhubanti Bagchi;Amitabh Bhattacharya,Hindi,Energetic,Dance,0.723,0.818,0.518,0.00109,0.826,90.002,-6.563,0.115
+Taras,Sachin-Jigar;Jasmine Sandlas;Amitabh Bhattacharya,Hindi,Energetic,Dance,0.74,0.795,0.19,0.00176,0.647,96.958,-5.6,0.113
+Tum Se,Sachin-Jigar;Raghav Chaitanya;Varun Jain;Indraneel,Hindi,Romantic,Soul,0.612,0.595,0.68,1.11e-06,0.435,99.991,-6.356,0.0331
+Aayi Nai,Sachin-Jigar;Pawan Singh;Simran Choudhary;Divya Kumar;Amitabh Bhattacharya,Hindi,Energetic,Dance,0.862,0.645,0.589,0.000535,0.862,122.998,-5.42,0.0418
+Aaj Ki Raat,Sachin-Jigar;Madhubanti Bagchi;Divya Kumar;Amitabh Bhattacharya,Hindi,Energetic,Dance,0.702,0.853,0.345,4.19e-06,0.643,116.027,-5.164,0.0546
+Jaana Samjho Na,Aditya Rikhari;Tulsi Kumar;Lijo George-Dj Chetas,Hindi,Romantic,Soul,0.771,0.527,0.269,2.34e-06,0.558,99.981,-7.601,0.0414
+Tumhare Hi Rahenge Hum,Sachin-Jigar;Varun Jain;Shilpa Rao;Amitabh Bhattacharya,Hindi,Romantic,Soul,0.674,0.516,0.735,9.82e-06,0.602,115.005,-8.494,0.0285
+Pehle Bhi Main,Vishal Mishra;Raj Shekhar,Hindi,Romantic,Soul,0.413,0.406,0.768,2.22e-06,0.281,76.944,-10.23,0.0353
+Kamariya,Aastha Gill;Sachin Sanghvi;Jigar Saraiya;Divya Kumar,Hindi,Energetic,Dance,0.825,0.666,0.143,2.81e-06,0.763,96.987,-4.847,0.0554
+London Thumakda,Labh Janjua;Sonu Kakkar;Neha Kakkar,Hindi,Energetic,Dance,0.835,0.718,0.363,0.000919,0.64,139.968,-6.614,0.0816
+AANKH,Sunidhi Chauhan;Rusha & Blizza,Hindi,Energetic,Dance,0.625,0.542,0.145,6.26e-06,0.539,96.385,-5.848,0.283
+Kala Chashma,Prem & Hardeep;Amar Arshi;Badshah;Neha Kakkar;Indeep Bakshi;Amrik Singh,Hindi,Energetic,Dance,0.801,0.856,0.0984,7.24e-05,0.919,106.029,-4.233,0.065
+Baby Doll,Meet Bros Anjjan;Kanika Kapoor,Hindi,Energetic,Dance,0.836,0.839,0.275,7.23e-06,0.508,103.991,-2.975,0.106
+Illegal Weapon 2.0,Jasmine Sandlas;Garry Sandhu,Hindi,Energetic,Dance,0.805,0.919,0.101,0.00343,0.494,94.993,-1.294,0.0938
+Kar Gayi Chull,Badshah;Amaal Mallik;Fazilpuria;Sukriti Kakar;Neha Kakkar,Hindi,Energetic,Dance,0.827,0.737,0.0316,0.000322,0.873,121.99,-5.473,0.0764
+Nashe Si Chadh Gayi,Vishal-Shekhar;Arijit Singh;Caralisa Monteiro;Jaideep Sahni,Hindi,Romantic,Soul,0.799,0.784,0.11,2.84e-06,0.26,96.953,-5.207,0.0519
+Psycho Saiyaan,Sachet Tandon;Dhvani Bhanushali;Tanishk Bagchi,Hindi,Energetic,Dance,0.785,0.722,0.0363,4.24e-06,0.848,189.857,-2.604,0.158
+Coca Cola,Tony Kakkar;Neha Kakkar;Young Desi;Tanishk Bagchi,Hindi,Energetic,Dance,0.722,0.867,0.121,0.0052,0.893,102.009,-3.652,0.0904
+Choli Ke Peeche,Diljit Dosanjh;Alka Yagnik;Ila Arun;IP Singh;Akshay & IP,Hindi,Energetic,Dance,0.749,0.879,0.204,3.09e-05,0.847,100.039,-3.588,0.0816
+Dilbar,Neha Kakkar;Dhvani Bhanushali;Ikka;Tanishk Bagchi,Hindi,Energetic,Dance,0.725,0.912,0.155,7.68e-05,0.674,104.054,-3.665,0.0851
+Tu Hi Disda,Pritam;Arijit Singh;Nikhita Gandhi;Kumaar,Hindi,Romantic,Soul,0.664,0.809,0.409,0.00575,0.65,114.995,-4.486,0.0308
+Jaguar,M Maddy,Hindi,Energetic,Dance,0.807,0.821,0.106,0.00275,0.693,100.007,-5.136,0.0511
+ICEBOY,Asal Kolaar;SHIV PAUL,Tamil,Energetic,Dance,0.768,0.526,0.418,0.00316,0.922,161.894,-12.779,0.33
+Maname,Sarah Black,Tamil,Calm,Acoustic,0.442,0.212,0.884,0.0,0.363,83.575,-11.41,0.0497
+IMAYE,Shabir Sulthan;Srinisha Jayaseelan;Roshan Jamrock,Tamil,Romantic,Soul,0.563,0.749,0.124,8.25e-06,0.322,153.956,-6.516,0.115
+Maayam Neeyadi,Harsha Vardhan;Sublahshini;Vivek,Tamil,Romantic,Soul,0.528,0.428,0.792,7.26e-06,0.576,163.862,-10.569,0.0505
+POCHA,Sublahshini;Anand Kashinath,Tamil,Energetic,Dance,0.721,0.631,0.0165,0.0,0.63,140.002,-9.665,0.0562
+7tb Kaadhal,Sanjay Subrahmanyan;Santhosh Dhayanidhi;Madhan Karky,Tamil,Romantic,Soul,0.624,0.5,0.81,0.000667,0.238,139.929,-10.151,0.0483
+Kaadhal Yaathiriye,rudh;Sanjeeta Bhattacharya;Thamizh Aadhavan,Tamil,Romantic,Soul,0.607,0.864,0.265,1.27e-05,0.585,95.042,-6.473,0.152
+Yaen,Abhay Jodhpurkar;Varsha Gopinath;NZM,Tamil,Sad,Blues,0.61,0.549,0.374,0.0357,0.266,109.933,-8.535,0.0298
+Orey Oru Life,Anoop Sankar,Tamil,Calm,Acoustic,0.673,0.414,0.141,0.00271,0.337,95.058,-12.7,0.0322
+Thendralil,Charulatha Mani,Tamil,Calm,Acoustic,0.651,0.465,0.134,2.3e-06,0.394,120.032,-9.515,0.0305
+Raajabhodai,Srivijay Ragavan;Sri Jeyanthan,Tamil,Energetic,Dance,0.627,0.522,0.559,0.0,0.378,109.987,-8.434,0.0275
+LOVE UNDANATHE,KARTHI;Sreejith Edavana,Tamil,Romantic,Soul,0.455,0.419,0.39,0.000293,0.545,95.041,-14.279,0.0943
+Oyaamaley,Adithya RK;Samanwitha Prashanth;A K PRRIYAN;Sowhmya Rajesh,Tamil,Romantic,Soul,0.622,0.769,0.376,0.00225,0.589,150.015,-6.309,0.101
+Fancy Store,ofRO;Kelithee,Tamil,Happy,Pop,0.556,0.53,0.186,2.11e-05,0.26,85.276,-7.8,0.377
+ANBIYE,Benny Dayal;Rozario;Pa Hariharan,Tamil,Romantic,Soul,0.666,0.663,0.148,0.0572,0.549,174.016,-6.823,0.232
+Naa Enna Pannen,Saisharan,Tamil,Sad,Blues,0.502,0.457,0.742,0.0,0.335,82.091,-7.649,0.0287
+Vizhiyale,Naveed Rehman;Saindhavi,Tamil,Romantic,Soul,0.618,0.304,0.798,0.0,0.575,120.12,-11.959,0.0338
+Neeyedhan,NV Vigneshwer Karthik;Alexandra Joy,Tamil,Romantic,Soul,0.674,0.441,0.367,4.17e-06,0.834,180.185,-7.739,0.0868
+Smitas Bhimavaram Beat (Tamil),Noel Sean;Smita,Tamil,Happy,Pop,0.489,0.875,0.41,0.252,0.652,82.488,-9.559,0.204
+"Kadhol - From ""Think Indie""",Urban Thozha;Praveen PKP,Tamil,Romantic,Soul,0.853,0.847,0.55,0.314,0.972,114.975,-5.125,0.0575
+Maalai Pozhudhil,Sathyaprakash,Tamil,Calm,Acoustic,0.613,0.525,0.778,0.0265,0.536,85.037,-8.672,0.0423
+Hey Raasathi,Samson P Moses;Sam Vishal,Tamil,Romantic,Soul,0.635,0.606,0.359,0.0203,0.712,81.995,-6.096,0.0401
+Theeradha,Luksimi Sivaneswaralingam,Tamil,Sad,Blues,0.663,0.498,0.59,0.0834,0.214,99.974,-9.73,0.0615
+Feeka,gini;NEVERSOBER,Hindi,Sad,Blues,0.677,0.464,0.657,0.0,0.518,79.992,-5.413,0.0336
+Na Jaaney Kyun,Midival Punditz;Papon,Hindi,Calm,Acoustic,0.56,0.449,0.243,0.000949,0.568,79.954,-11.474,0.0492
+Dil Se,Yawar Abdal,Hindi,Romantic,Soul,0.44,0.508,0.677,0.0011,0.358,144.005,-9.611,0.0411
+Zarii,rohh;Mr. Doss;Prateeksha Srivastava,Hindi,Romantic,Soul,0.516,0.361,0.426,0.0159,0.293,159.829,-9.495,0.084
+Aasmani,Samad Khan,Hindi,Calm,Acoustic,0.764,0.505,0.723,0.00159,0.651,111.99,-7.261,0.0353
+Mere Qareeb,Neyhal;Ramil Ganjoo,Hindi,Romantic,Soul,0.629,0.484,0.18,1.86e-06,0.341,109.992,-6.747,0.0384
+Chand Takiye,Ankur Tewari;Kausar Munir,Hindi,Calm,Acoustic,0.664,0.274,0.8,0.422,0.225,139.865,-10.484,0.0357
+Angane,Reyan;Melvin;ThirumaLi;ThudWiser,Malayalam,Happy,Pop,0.493,0.582,0.0182,0.0,0.718,127.928,-6.959,0.116
+Luv Panlam,Zaran;Retro,Tamil,Happy,Pop,0.456,0.44,0.863,0.000276,0.637,132.99,-9.349,0.0654
+Paatha Edathila,808Krshna;Sublahshini;Adesh Krishna,Tamil,Energetic,Dance,0.699,0.659,0.477,8.23e-06,0.537,125.119,-5.479,0.161
+Waistline (Bonus),Clickz;3D Sound,Tamil,Happy,Pop,0.645,0.613,0.0664,0.00118,0.548,104.037,-10.703,0.0322
+Nonsense,ThirumaLi;Elisha Abraham;S. Janaki;Jay Stellar;Ilaiyaraaja,Tamil,Energetic,Dance,0.774,0.827,0.067,0.000109,0.407,99.006,-5.511,0.133
+2033 (Bonus),Clickz;3D Sound;BSP,Tamil,Happy,Pop,0.417,0.676,0.0166,0.0247,0.514,91.36,-8.68,0.0492
+manase,cavya sound;Pritt;dilushselva,Tamil,Romantic,Soul,0.618,0.702,0.0755,0.0489,0.185,105.033,-8.187,0.0557
+Dhiruthi,Reyan,Tamil,Calm,Acoustic,0.732,0.529,0.768,0.0779,0.704,101.994,-6.23,0.134
+Luv Panlam 2.0,PravZ;Zaran;Retro,Tamil,Happy,Pop,0.63,0.725,0.227,0.0179,0.555,100.0,-8.694,0.081
+Maayam (feat. Pritt),Arthi;Pritt;Lamsi,Tamil,Romantic,Soul,0.654,0.897,0.0504,0.803,0.778,139.968,-5.188,0.0648
+Urimena,Priyesh Mothukuri;Raazi,Telugu,Romantic,Soul,0.598,0.456,0.676,0.0,0.539,119.944,-9.257,0.029
+Niluvanivvade,Vijai Bulganin,Telugu,Romantic,Soul,0.646,0.818,0.186,0.0502,0.532,84.989,-4.944,0.0631
+Oh Kshnam Navvune Visuru,Meghana;Vijai Bulganin,Telugu,Romantic,Soul,0.664,0.416,0.381,6.54e-06,0.443,93.986,-11.879,0.0596
+Emone,Vijai Bulganin;Aditi Bhavaraju,Telugu,Romantic,Soul,0.663,0.441,0.767,4.59e-06,0.347,133.965,-9.225,0.0345
+Malupu,Manish Kumar,Telugu,Sad,Blues,0.534,0.601,0.198,0.0,0.42,139.96,-7.716,0.0283
+Ayyayyo,The Fantasia Men;Suresh Banisetti,Telugu,Sad,Blues,0.542,0.54,0.372,0.0,0.449,115.043,-6.934,0.0311
+The Student Anthem,Anivee;Inno Genga;Sambhavam,Telugu,Energetic,Dance,0.96,0.924,0.323,0.000395,0.649,123.986,-8.202,0.172
+Toyiba,Vijai Bulganin,Telugu,Romantic,Soul,0.771,0.836,0.461,5.25e-05,0.413,107.976,-7.334,0.113
+Lollipop,Sid Sriram,Telugu,Romantic,Soul,0.612,0.562,0.343,1.13e-06,0.392,79.982,-7.247,0.043
+Ammadi,Nutana Mohan;Vijai Bulganin,Telugu,Romantic,Soul,0.719,0.564,0.306,6.96e-05,0.531,107.95,-10.994,0.0539
+Myra,Vijai Bulganin;Sindhuja Srinivasan,Telugu,Romantic,Soul,0.733,0.607,0.791,1.11e-05,0.53,108.0,-9.637,0.0354
+Yemaiundacho,Vijai Bulganin,Telugu,Sad,Blues,0.69,0.589,0.146,0.0,0.464,119.98,-8.603,0.0313
+Oh Pilla,Haricharan;Harini Ivaturi;The Fantasia Men,Telugu,Romantic,Soul,0.583,0.662,0.471,0.0,0.33,130.98,-6.889,0.0372
+Vennela,Vijai Bulganin;Sindhuja Srinivasan;Adithya RK,Telugu,Romantic,Soul,0.416,0.532,0.621,0.00853,0.475,104.947,-10.298,0.0342
+MAYA CHESESAVE,Afroz Ali;Syed Sohel Ryan;Lavanya Anthanna;CNU BEATS,Telugu,Romantic,Soul,0.588,0.511,0.149,0.0,0.33,150.055,-10.676,0.0418
+Neetho Unta,Ajay Arasada,Telugu,Romantic,Soul,0.619,0.523,0.409,0.0,0.487,86.02,-6.931,0.0264
+Priyathama,Sekhar Chandhra;Sid Sriram,Telugu,Romantic,Soul,0.335,0.536,0.327,3.14e-06,0.19,195.068,-6.873,0.0485
+Gayam Chesesave,Ishaq Vali;Kalyan Nayak,Telugu,Sad,Blues,0.779,0.521,0.774,0.00395,0.371,119.998,-8.001,0.0283
+Memem Chesamu Preminchesamu,Bharath Bandaru;Rohini Rachel,Telugu,Happy,Pop,0.355,0.479,0.941,3e-06,0.578,183.855,-8.883,0.0537
+Manasa Nuvvu Vinava,Priyesh Mothukuri;Raazi,Telugu,Romantic,Soul,0.539,0.333,0.918,0.000706,0.483,120.217,-11.404,0.033
+GANGA RAAJU,Vanila Gujjeti;Hanumanth Yadav,Telugu,Energetic,Dance,0.783,0.853,0.542,0.000209,0.916,77.514,-8.858,0.149
+Pori Rayee Jathara,Prabha,Telugu,Energetic,Dance,0.94,0.966,0.632,0.0115,0.859,134.035,-2.286,0.176
+Raindance (feat. Tems),Dave;Tems,English,Happy,Pop,0.796,0.741,0.236,0.0619,0.249,107.0,-6.815,0.0789
+Pavazha Malli,Sai Abhyankkar;Shruti Haasan;Vivek,Tamil,Romantic,Soul,0.481,0.795,0.413,7.71e-05,0.75,139.047,-6.398,0.134
+Khat,Navjot Ahuja,Hindi,Sad,Blues,0.593,0.413,0.765,0.000232,0.123,134.989,-10.334,0.0352
+Finding Her,Kushagra;Bharath;Saaheal,Hindi,Romantic,Soul,0.558,0.378,0.894,2.32e-06,0.44,170.195,-6.419,0.0526
+Bairan,Banjaare,Hindi,Sad,Blues,0.663,0.605,0.0954,5.09e-06,0.481,139.88,-7.028,0.0354
+Sahiba,Aditya Rikhari,Hindi,Romantic,Soul,0.675,0.432,0.551,0.0,0.431,100.007,-9.076,0.0332
+CHANEL,Tyla,English,Happy,Pop,0.861,0.77,0.133,0.0,0.883,114.958,-4.977,0.0529
+Haseen,Talwiinder;NDS;Rippy Grewal,Hindi,Romantic,Soul,0.461,0.455,0.775,0.0,0.397,175.669,-6.819,0.16
+death bed (coffee for your head),Powfu;beabadoobee,English,Sad,Blues,0.726,0.431,0.731,0.0,0.348,144.026,-8.765,0.135
+Aasa Kooda,Sai Abhyankkar;Sai Smriti,Tamil,Romantic,Soul,0.675,0.537,0.48,0.00112,0.534,98.003,-9.401,0.0352
+Sithira Puthiri,Sai Abhyankkar;Vivek,Tamil,Romantic,Soul,0.467,0.723,0.247,0.0,0.316,105.093,-7.539,0.146
+Katchi Sera,Sai Abhyankkar,Tamil,Energetic,Dance,0.765,0.642,0.243,0.00104,0.822,148.465,-8.48,0.115
+KALYANI,ARJN;KDS;FIFTY4;RONN,Malayalam,Happy,Pop,0.632,0.726,0.415,0.0327,0.436,195.917,-7.5,0.192
+Paro,Aditya Rikhari;UNPLG'd,Hindi,Romantic,Soul,0.694,0.292,0.907,0.0,0.733,150.495,-9.85,0.139
+bargad,sufr;Arpit Bala;toorjo dey,Hindi,Calm,Acoustic,0.378,0.715,0.294,0.0,0.6,76.244,-4.303,0.224
+Dekha Hi Nahi,Osho Jain,Hindi,Sad,Blues,0.569,0.221,0.791,0.0,0.384,156.24,-12.755,0.0595
+Co2,Prateek Kuhad,Hindi,Sad,Blues,0.533,0.678,0.663,0.0,0.683,80.96,-5.244,0.0256
+Baarishein,Anuv Jain,Hindi,Romantic,Soul,0.476,0.124,0.927,0.0,0.19,94.299,-9.463,0.0443
+Husn,Anuv Jain,Hindi,Romantic,Soul,0.527,0.376,0.682,0.0,0.24,151.928,-9.974,0.0298
+Dhundhala,Yashraj;Dropped Out;Talwiinder,Hindi,Sad,Blues,0.641,0.449,0.133,6.39e-05,0.491,99.899,-9.568,0.162
+Paaro,Aditya Rikhari,Hindi,Romantic,Soul,0.623,0.424,0.552,3.3e-06,0.425,140.052,-10.633,0.0665
+Aarzu,Noor;Khan;Madhurxo,Hindi,Romantic,Soul,0.694,0.384,0.673,0.0024,0.377,105.019,-12.613,0.146
+Zulfein,Mehul Mahesh;Dj AYnik,Hindi,Romantic,Soul,0.895,0.562,0.0656,0.000898,0.561,99.015,-5.41,0.075
+Thattukolede,Vijai Bulganin;Sindhuja Srinivasan,Telugu,Romantic,Soul,0.652,0.477,0.428,0.0,0.325,129.985,-10.388,0.0325
+Vellake,Bharatt-Saurabh;Yazin Nizar;Anirudh Ravichander;Suresh Banisetti,Telugu,Happy,Pop,0.652,0.626,0.684,1.81e-05,0.444,147.03,-7.619,0.0339
+Malle Chettu,Boddu Dilip Kumar;Kalyan Keys,Telugu,Calm,Acoustic,0.617,0.916,0.319,1.05e-05,0.815,176.93,-5.572,0.0881
+Mamidi Konala Meena Mabbulemo Nilichinayi,Madhu Priya;Nagavva chunchu;Kalyan Keys,Telugu,Happy,Pop,0.727,0.965,0.632,0.0,0.861,143.942,-1.525,0.113
+Vari Vari (Unna Kaadhaliche),Dhee;Santhosh,Telugu,Romantic,Soul,0.805,0.522,0.677,6.92e-05,0.695,120.667,-6.66,0.217
+Nimmathota Vanamulo DJ,Singer Prabha,Telugu,Energetic,Dance,0.773,0.99,0.0914,0.736,0.843,138.026,-0.837,0.0914
+Nenjin Ezhuth,Adarsh Krishnan N;Vidya Lakshmi G,Tamil,Romantic,Soul,0.522,0.533,0.806,2.45e-05,0.355,133.989,-10.352,0.0369
+Maara Makka,rudh,Tamil,Energetic,Dance,0.68,0.634,0.788,5.45e-05,0.625,132.195,-9.346,0.331
+Orasaadha - Madras Gig,Vivek - Mervin;Ku Karthik,Tamil,Romantic,Soul,0.587,0.776,0.141,0.0,0.606,159.906,-4.892,0.0807
+Pogiren,Mugen Rao;Prashan Sean,Tamil,Sad,Blues,0.455,0.774,0.843,0.0,0.215,142.032,-7.744,0.0569
+NERA,ARJN;KDS;RONN,Hindi,Energetic,Dance,0.868,0.722,0.285,0.00736,0.801,110.033,-5.517,0.116
+SHERIYA,ARJN;KDS;RONN,Hindi,Energetic,Dance,0.782,0.745,0.158,1.92e-06,0.286,98.045,-6.589,0.237
+Bye,Aditya Bhardwaj,Hindi,Sad,Blues,0.571,0.814,0.0433,8.73e-05,0.461,168.064,-7.515,0.121
+Kehne Lagaa,Rushil Aswal,Hindi,Romantic,Soul,0.591,0.414,0.85,0.000421,0.615,99.809,-15.752,0.0403
+Leja,Lost Stories;JAI DHIR,Hindi,Happy,Pop,0.588,0.553,0.157,6.09e-05,0.17,102.967,-8.05,0.0396
+Baarish Mein Phir,Saahel,Hindi,Romantic,Soul,0.642,0.612,0.527,0.00043,0.144,132.997,-6.846,0.0359
+nadaaniyan,Akshath,Hindi,Romantic,Soul,0.698,0.334,0.721,0.0,0.694,94.123,-6.297,0.0291
+Banda Kaam Ka,Chaar Diwaari;Sanjith Hegde,Hindi,Energetic,Dance,0.778,0.622,0.411,1.19e-06,0.752,114.018,-7.839,0.18
+Savera,Iqlipse Nova;Anubha Bajaj,Hindi,Calm,Acoustic,0.775,0.418,0.527,0.0,0.822,108.057,-10.342,0.0327
+Farq hai,Suzonn,Hindi,Sad,Blues,0.8,0.209,0.865,4.11e-05,0.74,87.972,-12.652,0.0408
+Alfaazo,Mitraz,Hindi,Romantic,Soul,0.688,0.523,0.365,0.0038,0.284,100.055,-8.67,0.0349
+Waqt Ki Baatein,Dream Note,Hindi,Calm,Acoustic,0.556,0.202,0.915,0.0381,0.2,145.017,-16.397,0.0324
+Kaahe Mose,Garvit - Priyansh;Garvit Soni;Priyansh Srivastava,Hindi,Calm,Acoustic,0.572,0.569,0.0428,0.0,0.292,108.049,-7.982,0.0312
+Faasle,Aditya Rikhari,Hindi,Sad,Blues,0.645,0.324,0.754,0.000727,0.493,162.037,-13.621,0.0545
+Paiya Dei,Asal Kolaar;Anand Kashinath,Tamil,Energetic,Dance,0.815,0.752,0.414,0.000211,0.489,100.089,-5.939,0.302
+Champagini,Asal Kolaar;Urban Thozha,Tamil,Energetic,Dance,0.594,0.848,0.413,0.000326,0.828,145.884,-6.033,0.396

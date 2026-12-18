@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Melody - Personalized Music</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <header class="navbar">
+        <div class="logo">♫ Melody</div>
+        <div class="nav-text">Your Personal Music Companion</div>
+    </header>
+
+    <main>
+
+        {% if not recommendations %}
+
+        <section class="welcome-section">
+
+            <p class="small-heading">YOUR MUSIC, YOUR MOMENT</p>
+
+            <h1>Find music that matches <span>your mood.</span></h1>
+
+            <p class="subtitle">
+                Tell us how you feel and choose your preferred language.
+                We'll create a personalized playlist for you.
+            </p>
+
+        </section>
+
+        <section class="selection-section">
+
+            <form method="POST">
+
+                <h2>01. How are you feeling?</h2>
+
+                <div class="mood-grid">
+
+                    {% for mood, details in moods.items() %}
+
+                    <label class="mood-option">
+
+                        <input type="radio"
+                               name="mood"
+                               value="{{ mood }}"
+                               required>
+
+                        <div class="mood-card">
+
+                            <span class="mood-emoji">
+                                {{ details.emoji }}
+                            </span>
+
+                            <h3>{{ mood }}</h3>
+
+                            <p>{{ details.description }}</p>
+
+                        </div>
+
+                    </label>
+
+                    {% endfor %}
+
+                </div>
+
+                <h2 class="language-heading">
+                    02. Choose your language
+                </h2>
+
+                <select name="language" required>
+
+                    <option value="" disabled selected>
+                        Select your language
+                    </option>
+
+                    {% for language in languages %}
+
+                    <option value="{{ language }}">
+                        {{ language }}
+                    </option>
+
+                    {% endfor %}
+
+                </select>
+
+                <button type="submit" class="recommend-button">
+                    Find My Music ♫
+                </button>
+
+            </form>
+
+        </section>
+
+        {% endif %}
+
+
+        {% if recommendations %}
+
+        <section class="results-section">
+
+            <p class="small-heading">YOUR PERSONALIZED PLAYLIST</p>
+
+            <h1>
+                Music for your <span>{{ selected_mood }} mood</span>
+                {{ moods[selected_mood].emoji }}
+            </h1>
+
+            <p class="subtitle">
+                Language: {{ selected_language }}
+            </p>
+
+            {% if message %}
+                <p class="message">{{ message }}</p>
+            {% endif %}
+
+            <div class="song-list">
+
+                {% for song in recommendations %}
+
+                <div class="song-card">
+
+                    <div class="song-icon">♫</div>
+
+                    <div class="song-info">
+
+                        <h3>{{ song.track_name }}</h3>
+
+                        <p>{{ song.artists }}</p>
+
+                    </div>
+
+                    <div class="song-details">
+
+                        <span>{{ song.language }}</span>
+
+                        <small>{{ song.track_genre }}</small>
+
+                    </div>
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+            <a href="/" class="back-button">
+                ← Choose Another Mood
+            </a>
+
+        </section>
+
+        {% elif message %}
+
+        <p class="message">{{ message }}</p>
+
+        <a href="/" class="back-button">
+            ← Try Again
+        </a>
+
+        {% endif %}
+
+    </main>
+
+    <footer>
+        ♫ Melody — Music that matches your mood.
+    </footer>
+
+</div>
+
+</body>
+</html>

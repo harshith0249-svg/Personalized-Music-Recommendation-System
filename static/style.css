@@ -1,0 +1,343 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background:
+        radial-gradient(circle at 15% 15%, #35205d 0%, transparent 35%),
+        radial-gradient(circle at 85% 80%, #153e55 0%, transparent 35%),
+        #090914;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5px;
+    margin-bottom: 70px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #d9a7ff;
+}
+
+.nav-text {
+    color: #aaa7bd;
+    font-size: 13px;
+}
+
+.welcome-section,
+.results-section {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.small-heading {
+    color: #c084fc;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+h1 span {
+    background: linear-gradient(90deg, #ff8bd1, #a78bfa, #67e8f9);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    color: #aaa7bd;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 620px;
+    margin: auto;
+}
+
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin: 45px 0 70px;
+}
+
+.mood-form {
+    width: 100%;
+}
+
+.mood-card {
+    width: 100%;
+    min-height: 235px;
+    padding: 28px 20px;
+    text-align: left;
+    color: white;
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 22px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.mood-card:hover {
+    transform: translateY(-8px);
+    border-color: #c084fc;
+    background: rgba(167, 139, 250, 0.12);
+    box-shadow: 0 15px 40px rgba(167, 139, 250, 0.12);
+}
+
+.mood-emoji {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.mood-card h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.mood-card p {
+    color: #aaa7bd;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.choose-text {
+    display: inline-block;
+    color: #d8b4fe;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 17px;
+}
+
+.results-section {
+    max-width: 800px;
+    margin: 0 auto 70px;
+}
+
+.song-list {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    text-align: left;
+}
+
+.song-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    transition: 0.25s ease;
+}
+
+.song-card:hover {
+    background: rgba(167, 139, 250, 0.12);
+    transform: translateX(5px);
+}
+
+.song-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    font-size: 25px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #9333ea, #ec4899);
+}
+
+.song-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.song-info h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+}
+
+.song-info p {
+    font-size: 12px;
+    color: #aaa7bd;
+    overflow-wrap: anywhere;
+}
+
+.genre {
+    color: #d8b4fe;
+    background: rgba(192, 132, 252, 0.12);
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 13px 22px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #a78bfa;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #a78bfa;
+    color: #090914;
+}
+
+footer {
+    text-align: center;
+    color: #77748b;
+    font-size: 12px;
+    padding: 25px 0;
+}
+
+@media (max-width: 750px) {
+    .mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        margin-bottom: 45px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-container {
+        padding: 18px;
+    }
+
+    .mood-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-text {
+        font-size: 10px;
+    }
+
+    .genre {
+        display: none;
+    }
+}
+
+.selection-section {
+    max-width: 950px;
+    margin: 40px auto 70px;
+}
+
+.selection-section h2 {
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.mood-option {
+    cursor: pointer;
+}
+
+.mood-option input {
+    display: none;
+}
+
+.mood-option input:checked + .mood-card {
+    border-color: #c084fc;
+    background: rgba(167, 139, 250, 0.2);
+    box-shadow: 0 0 20px rgba(192, 132, 252, 0.2);
+}
+
+.mood-card {
+    height: 100%;
+}
+
+.language-heading {
+    margin-top: 45px;
+}
+
+.selection-section select {
+    width: 100%;
+    padding: 17px;
+    border-radius: 12px;
+    border: 1px solid #75618f;
+    background: #171326;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.selection-section select option {
+    background: #171326;
+    color: white;
+}
+
+.recommend-button {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    background: linear-gradient(90deg, #9333ea, #ec4899);
+    transition: 0.3s;
+}
+
+.recommend-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(192, 132, 252, 0.25);
+}
+
+.song-details {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.song-details span {
+    color: #d8b4fe;
+    font-size: 12px;
+}
+
+.song-details small {
+    color: #aaa7bd;
+    font-size: 11px;
+}
+
+.message {
+    color: #fbbf24;
+    text-align: center;
+    margin: 25px;
+}
